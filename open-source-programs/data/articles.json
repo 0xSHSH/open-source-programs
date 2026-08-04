@@ -1,0 +1,301 @@
+[
+  {
+    "id": "how-to-contribute-to-open-source",
+    "title": "How to Contribute to Open Source",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/how-to-contribute/",
+    "summary": "The canonical starting point: why to contribute, how to find a project that fits, and exactly what a first contribution looks like from issue to merged PR.",
+    "tags": [
+      "beginner",
+      "contributing",
+      "guide"
+    ],
+    "readingTime": "18 min",
+    "year": "2025",
+    "topic": "contributing"
+  },
+  {
+    "id": "starting-an-open-source-project",
+    "title": "Starting an Open Source Project",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/starting-a-project/",
+    "summary": "How to decide whether to open source your work, choose a licence, name the project, and write the README and CONTRIBUTING files people actually read.",
+    "tags": [
+      "maintaining",
+      "licensing",
+      "docs"
+    ],
+    "readingTime": "16 min",
+    "year": "2025",
+    "topic": "maintaining"
+  },
+  {
+    "id": "best-practices-for-maintainers",
+    "title": "Best Practices for Maintainers",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/best-practices/",
+    "summary": "Practical guidance on documenting processes, saying no gracefully, delegating work, and keeping maintenance sustainable as a project grows.",
+    "tags": [
+      "maintaining",
+      "process",
+      "sustainability"
+    ],
+    "readingTime": "15 min",
+    "year": "2025",
+    "topic": "maintaining"
+  },
+  {
+    "id": "building-welcoming-communities",
+    "title": "Building Welcoming Communities",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/building-community/",
+    "summary": "How to set a friendly tone, write a code of conduct, share ownership, and grow a contributor base instead of an audience of drive-by users.",
+    "tags": [
+      "community",
+      "mentoring",
+      "governance"
+    ],
+    "readingTime": "14 min",
+    "year": "2025",
+    "topic": "community"
+  },
+  {
+    "id": "leadership-and-governance",
+    "title": "Leadership and Governance",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/leadership-and-governance/",
+    "summary": "Compares BDFL, meritocracy, and liberal contribution governance models, and explains when to formalise decision-making and add co-maintainers.",
+    "tags": [
+      "governance",
+      "maintaining",
+      "community"
+    ],
+    "readingTime": "12 min",
+    "year": "2025",
+    "topic": "maintaining"
+  },
+  {
+    "id": "getting-paid-for-open-source-work",
+    "title": "Getting Paid for Open Source Work",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/getting-paid/",
+    "summary": "Funding models for maintainers and contributors: sponsorships, grants, foundations, employment, and how to make the case for financial support.",
+    "tags": [
+      "funding",
+      "career",
+      "sustainability"
+    ],
+    "readingTime": "14 min",
+    "year": "2025",
+    "topic": "career"
+  },
+  {
+    "id": "open-source-metrics",
+    "title": "Open Source Metrics",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/metrics/",
+    "summary": "Which project metrics actually matter — discovery, usage, retention, contributor conversion — and how to measure project health honestly.",
+    "tags": [
+      "maintaining",
+      "metrics",
+      "engineering"
+    ],
+    "readingTime": "11 min",
+    "year": "2025",
+    "topic": "engineering"
+  },
+  {
+    "id": "legal-side-of-open-source",
+    "title": "The Legal Side of Open Source",
+    "source": "Open Source Guides",
+    "url": "https://opensource.guide/legal/",
+    "summary": "Plain-English explanation of licences, copyright, employer IP, CLAs and DCOs — the legal essentials every contributor and maintainer should know.",
+    "tags": [
+      "licensing",
+      "legal",
+      "maintaining"
+    ],
+    "readingTime": "13 min",
+    "year": "2025",
+    "topic": "maintaining"
+  },
+  {
+    "id": "choose-an-open-source-license",
+    "title": "Choose an Open Source License",
+    "source": "choosealicense.com",
+    "url": "https://choosealicense.com/",
+    "summary": "GitHub's decision guide for picking a licence, with side-by-side comparisons of MIT, Apache-2.0, GPL, AGPL and other common options.",
+    "tags": [
+      "licensing",
+      "legal"
+    ],
+    "readingTime": "6 min",
+    "year": "2025",
+    "topic": "maintaining"
+  },
+  {
+    "id": "best-practices-for-pull-requests",
+    "title": "Best Practices for Pull Requests",
+    "source": "GitHub Docs",
+    "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/best-practices-for-pull-requests",
+    "summary": "GitHub's official advice on scoping PRs small, writing descriptions reviewers can act on, linking issues, and keeping review cycles short.",
+    "tags": [
+      "contributing",
+      "code-review",
+      "github"
+    ],
+    "readingTime": "8 min",
+    "year": "2025",
+    "topic": "contributing"
+  },
+  {
+    "id": "how-to-write-a-git-commit-message",
+    "title": "How to Write a Git Commit Message",
+    "source": "cbea.ms",
+    "url": "https://cbea.ms/git-commit/",
+    "summary": "The seven rules of a great commit message, and why commit history quality directly determines how maintainable a project stays.",
+    "tags": [
+      "git",
+      "contributing",
+      "engineering"
+    ],
+    "readingTime": "10 min",
+    "year": "2024",
+    "topic": "engineering"
+  },
+  {
+    "id": "conventional-commits-spec",
+    "title": "Conventional Commits Specification",
+    "source": "conventionalcommits.org",
+    "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+    "summary": "A lightweight commit message convention that enables automated changelogs and semantic version bumps in open source release pipelines.",
+    "tags": [
+      "git",
+      "releases",
+      "engineering"
+    ],
+    "readingTime": "7 min",
+    "year": "2024",
+    "topic": "engineering"
+  },
+  {
+    "id": "semantic-versioning-spec",
+    "title": "Semantic Versioning 2.0.0",
+    "source": "semver.org",
+    "url": "https://semver.org/",
+    "summary": "The versioning contract most open source libraries follow, explaining exactly what major, minor, and patch bumps promise to consumers.",
+    "tags": [
+      "releases",
+      "engineering",
+      "maintaining"
+    ],
+    "readingTime": "9 min",
+    "year": "2024",
+    "topic": "engineering"
+  },
+  {
+    "id": "google-summer-of-code-contributor-guide",
+    "title": "Google Summer of Code Contributor Guide",
+    "source": "Google Open Source",
+    "url": "https://google.github.io/gsocguides/student/",
+    "summary": "The official handbook for GSoC applicants: choosing an organisation, writing a proposal that gets accepted, and working well with mentors.",
+    "tags": [
+      "gsoc",
+      "programs",
+      "mentorship"
+    ],
+    "readingTime": "25 min",
+    "year": "2025",
+    "topic": "programs"
+  },
+  {
+    "id": "gsoc-mentor-guide",
+    "title": "Google Summer of Code Mentor Guide",
+    "source": "Google Open Source",
+    "url": "https://google.github.io/gsocguides/mentor/",
+    "summary": "How organisations select contributors, scope projects, and mentor effectively — essential reading if you want to understand how you are evaluated.",
+    "tags": [
+      "gsoc",
+      "mentoring",
+      "programs"
+    ],
+    "readingTime": "22 min",
+    "year": "2025",
+    "topic": "programs"
+  },
+  {
+    "id": "outreachy-applicant-guide",
+    "title": "Outreachy Applicant Guide",
+    "source": "Outreachy",
+    "url": "https://www.outreachy.org/docs/applicant/",
+    "summary": "Eligibility rules, the contribution period, and how to write a project timeline for Outreachy's paid internships for underrepresented groups.",
+    "tags": [
+      "outreachy",
+      "programs",
+      "internship"
+    ],
+    "readingTime": "20 min",
+    "year": "2025",
+    "topic": "programs"
+  },
+  {
+    "id": "lfx-mentorship-program",
+    "title": "LFX Mentorship Program",
+    "source": "The Linux Foundation",
+    "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
+    "summary": "Overview of the Linux Foundation's paid mentorship program: how terms work, which projects participate, and how mentees are selected.",
+    "tags": [
+      "lfx",
+      "programs",
+      "mentorship"
+    ],
+    "readingTime": "8 min",
+    "year": "2026",
+    "topic": "programs"
+  },
+  {
+    "id": "cncf-mentoring-programs",
+    "title": "CNCF Mentoring Programs",
+    "source": "GitHub — cncf/mentoring",
+    "url": "https://github.com/cncf/mentoring",
+    "summary": "The CNCF hub listing LFX, GSoC, and Outreachy opportunities across cloud native projects, plus mentee and mentor expectations.",
+    "tags": [
+      "programs",
+      "community",
+      "cloud-native"
+    ],
+    "readingTime": "12 min",
+    "year": "2026",
+    "topic": "programs"
+  },
+  {
+    "id": "contributor-covenant-code-of-conduct",
+    "title": "Contributor Covenant Code of Conduct",
+    "source": "Contributor Covenant",
+    "url": "https://www.contributor-covenant.org/version/2/1/code_of_conduct/",
+    "summary": "The most widely adopted code of conduct in open source, with enforcement guidelines maintainers can apply consistently and fairly.",
+    "tags": [
+      "community",
+      "governance",
+      "conduct"
+    ],
+    "readingTime": "7 min",
+    "year": "2024",
+    "topic": "community"
+  },
+  {
+    "id": "how-to-use-git-and-github-beginners-guide",
+    "title": "How to Use Git and GitHub — A Beginner's Guide",
+    "source": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/introduction-to-git-and-github/",
+    "summary": "A hands-on walkthrough of Git fundamentals and the GitHub fork-branch-PR workflow, aimed at making your first contribution painless.",
+    "tags": [
+      "git",
+      "beginner",
+      "contributing"
+    ],
+    "readingTime": "16 min",
+    "year": "2024",
+    "topic": "contributing"
+  }
+]

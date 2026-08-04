@@ -1,0 +1,856 @@
+[
+  {
+    "id": "beginner",
+    "order": 1,
+    "title": "Beginner",
+    "subtitle": "Learn Git, GitHub, and how open source actually works",
+    "summary": "Start by getting comfortable with the tools every open source project runs on: Git, GitHub, and the pull request workflow. You will learn to read a repository, follow its contributing guide, and make your first small, well-scoped change. The goal is confidence with the mechanics, not deep expertise.",
+    "duration": "6-8 weeks",
+    "outcomes": [
+      "Clone, branch, commit, and push confidently without fear of breaking things",
+      "Open a clean pull request from a fork and respond to review comments",
+      "Read a repository's README, CONTRIBUTING, and LICENSE to decide if it is a good fit",
+      "Ship at least one merged contribution, even if it is documentation"
+    ],
+    "skills": [
+      "Git basics: clone, branch, commit, push, pull",
+      "Forking and keeping a fork in sync with upstream",
+      "Writing clear commit messages",
+      "Opening and updating a pull request on GitHub",
+      "Markdown for READMEs and issue templates",
+      "Reading and filing a useful bug report",
+      "Using GitHub Issues, labels, and search filters",
+      "Setting up a local dev environment from project docs"
+    ],
+    "checklist": [
+      {
+        "id": "install-git",
+        "label": "Install Git, configure your name and email, and set up SSH keys for GitHub"
+      },
+      {
+        "id": "create-profile",
+        "label": "Create a GitHub profile with a bio, avatar, and pinned repositories"
+      },
+      {
+        "id": "first-repo",
+        "label": "Create your own repo and push a project with a README and a LICENSE file"
+      },
+      {
+        "id": "read-open-source-guide",
+        "label": "Read the 'How to Contribute to Open Source' guide on opensource.guide end to end"
+      },
+      {
+        "id": "fork-and-sync",
+        "label": "Fork a real repository, create a feature branch, and sync it with upstream"
+      },
+      {
+        "id": "first-issue",
+        "label": "File one clear, reproducible issue in a project you actually use"
+      },
+      {
+        "id": "first-pr",
+        "label": "Open your first pull request — a typo fix or docs improvement counts"
+      },
+      {
+        "id": "handle-review",
+        "label": "Address review feedback and push follow-up commits until your PR merges"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Personal portfolio site on GitHub Pages",
+        "description": "Build and deploy a static portfolio with GitHub Pages. Practice repo setup, commits, branches, and deployment from a real workflow.",
+        "difficulty": "beginner"
+      },
+      {
+        "title": "Documentation fix in a project you use",
+        "description": "Find an outdated or confusing paragraph in a tool's docs, fix it, and submit a PR. Focus on the contribution process, not code volume.",
+        "difficulty": "beginner"
+      },
+      {
+        "title": "Awesome-list style curated repo",
+        "description": "Create a curated resource list on a topic you know, write contribution guidelines, and invite one friend to submit a PR so you see both sides.",
+        "difficulty": "beginner"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Git and GitHub for Beginners — Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+        "length": "1h 8m"
+      },
+      {
+        "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
+        "channel": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
+        "length": "1h 9m"
+      },
+      {
+        "title": "How to Contribute to Open Source Projects — A Beginner's Guide",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=yzeVMecydCE",
+        "length": "1h 15m"
+      }
+    ],
+    "articles": [
+      {
+        "title": "How to Contribute to Open Source",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/how-to-contribute/"
+      },
+      {
+        "title": "About pull requests",
+        "source": "GitHub Docs",
+        "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests"
+      },
+      {
+        "title": "How to Use Git and GitHub — A Beginner's Guide",
+        "source": "freeCodeCamp",
+        "url": "https://www.freecodecamp.org/news/introduction-to-git-and-github/"
+      }
+    ],
+    "repos": [
+      {
+        "name": "firstcontributions/first-contributions",
+        "url": "https://github.com/firstcontributions/first-contributions",
+        "description": "A hands-on tutorial repository designed so that your very first pull request is guaranteed to be reviewed and merged.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "freeCodeCamp/freeCodeCamp",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+        "description": "The freeCodeCamp curriculum platform — an enormous, welcoming codebase with detailed contributor docs and beginner-labelled issues.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "EbookFoundation/free-programming-books",
+        "url": "https://github.com/EbookFoundation/free-programming-books",
+        "description": "A massive curated list of free learning resources. Great for practising the fork, edit, PR loop with real review standards.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "public-apis/public-apis",
+        "url": "https://github.com/public-apis/public-apis",
+        "description": "A collective list of free APIs. Low-barrier content contributions with automated linting that teaches you to read CI failures.",
+        "goodFirstIssues": true
+      }
+    ]
+  },
+  {
+    "id": "intermediate",
+    "order": 2,
+    "title": "Intermediate",
+    "subtitle": "Write real code, tests, and reviews in someone else's codebase",
+    "summary": "Move from docs and typo fixes to shipping actual code in projects you did not write. This stage is about navigating unfamiliar codebases, writing tests, understanding CI, and handling code review as a normal part of the work. You start to build a track record rather than a one-off contribution.",
+    "duration": "3-4 months",
+    "outcomes": [
+      "Navigate a large unfamiliar codebase and locate the code behind a reported bug",
+      "Write a fix with accompanying tests that pass in the project's CI",
+      "Rebase, squash, and resolve merge conflicts without panic",
+      "Give useful, kind code review feedback on someone else's pull request",
+      "Have 5+ merged code contributions across at least two projects"
+    ],
+    "skills": [
+      "Git rebase, interactive rebase, cherry-pick, and conflict resolution",
+      "Reading stack traces and using a debugger",
+      "Writing unit and integration tests",
+      "Reading and fixing CI pipelines (GitHub Actions)",
+      "Linters, formatters, and pre-commit hooks",
+      "Semantic versioning and changelogs",
+      "Conventional commits and PR descriptions that reviewers love",
+      "Reproducing bugs from issue reports",
+      "Reviewing pull requests constructively"
+    ],
+    "checklist": [
+      {
+        "id": "pick-project",
+        "label": "Pick one project you genuinely use and commit to it for three months"
+      },
+      {
+        "id": "build-from-source",
+        "label": "Build and run the project locally from source, including its test suite"
+      },
+      {
+        "id": "fix-real-bug",
+        "label": "Claim a confirmed bug issue and ship a fix with a regression test"
+      },
+      {
+        "id": "learn-rebase",
+        "label": "Practise interactive rebase to clean up a messy branch before review"
+      },
+      {
+        "id": "read-ci",
+        "label": "Read the project's GitHub Actions workflows and understand what gates a merge"
+      },
+      {
+        "id": "review-a-pr",
+        "label": "Leave a substantive review on someone else's open pull request"
+      },
+      {
+        "id": "join-chat",
+        "label": "Join the project's Discord, Slack, or mailing list and introduce yourself"
+      },
+      {
+        "id": "five-merged",
+        "label": "Reach five merged pull requests containing code, not just docs"
+      },
+      {
+        "id": "write-up",
+        "label": "Write a short blog post about one bug you fixed and what you learned"
+      }
+    ],
+    "projects": [
+      {
+        "title": "CLI tool with tests and CI",
+        "description": "Build a small command-line tool, add a full test suite, and wire up GitHub Actions to run lint and tests on every PR. Publish it to a package registry.",
+        "difficulty": "intermediate"
+      },
+      {
+        "title": "Bug-fix streak in one upstream project",
+        "description": "Fix five confirmed bugs in a single upstream repository over a quarter. Each fix must include a regression test and pass review.",
+        "difficulty": "intermediate"
+      },
+      {
+        "title": "Test coverage contribution",
+        "description": "Find an under-tested module in an open source project, add meaningful tests, and document the coverage improvement in your PR.",
+        "difficulty": "intermediate"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Advanced Git Tutorial — Interactive Rebase, Cherry-Picking, Reflog and more",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=qsTthZi23VE",
+        "length": "1h 10m"
+      },
+      {
+        "title": "GitHub Actions Tutorial — Basic Concepts and CI/CD Pipeline with Docker",
+        "channel": "TechWorld with Nana",
+        "url": "https://www.youtube.com/watch?v=R8_veQiYBjI",
+        "length": "32m"
+      },
+      {
+        "title": "How to Write Unit Tests — Testing Crash Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=u6QfIXgjwGQ",
+        "length": "2h 21m"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Best practices for pull requests",
+        "source": "GitHub Docs",
+        "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/best-practices-for-pull-requests"
+      },
+      {
+        "title": "Understanding GitHub Actions",
+        "source": "GitHub Docs",
+        "url": "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions"
+      },
+      {
+        "title": "How to Write a Git Commit Message",
+        "source": "cbea.ms",
+        "url": "https://cbea.ms/git-commit/"
+      }
+    ],
+    "repos": [
+      {
+        "name": "vercel/next.js",
+        "url": "https://github.com/vercel/next.js",
+        "description": "The React framework. Huge but exceptionally well-documented contribution process, with clear issue triage and test requirements.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "nodejs/node",
+        "url": "https://github.com/nodejs/node",
+        "description": "The Node.js runtime. A rigorous review culture that will teach you a great deal about C++, JavaScript, and large-project process.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "home-assistant/core",
+        "url": "https://github.com/home-assistant/core",
+        "description": "Open source home automation in Python. Thousands of integrations means plenty of self-contained, reviewable contributions.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "prettier/prettier",
+        "url": "https://github.com/prettier/prettier",
+        "description": "The opinionated code formatter. Bugs are usually small, reproducible, and test-driven — ideal for building a merge track record.",
+        "goodFirstIssues": true
+      }
+    ]
+  },
+  {
+    "id": "advanced",
+    "order": 3,
+    "title": "Advanced",
+    "subtitle": "Own features, design systems, and think about tradeoffs",
+    "summary": "You stop waiting for issues to be assigned and start proposing work. This stage is about system design, performance, security, and the judgement to know which changes are worth making. Your contributions become features and architectural improvements rather than isolated fixes.",
+    "duration": "4-6 months",
+    "outcomes": [
+      "Design and land a multi-file feature after discussing the approach upstream",
+      "Write a design proposal or RFC that maintainers can act on",
+      "Profile and measurably improve performance in a real codebase",
+      "Identify and responsibly disclose a security issue",
+      "Be trusted enough that maintainers request your review"
+    ],
+    "skills": [
+      "Software architecture and API design",
+      "Writing RFCs and design documents",
+      "Performance profiling and benchmarking",
+      "Debugging concurrency and race conditions",
+      "Secure coding and responsible disclosure",
+      "Backwards compatibility and deprecation strategy",
+      "Monorepo tooling and build systems",
+      "Release engineering and packaging",
+      "Reading and writing technical specifications",
+      "Mentoring newer contributors on your PRs"
+    ],
+    "checklist": [
+      {
+        "id": "propose-feature",
+        "label": "Open a design discussion upstream before writing code for a substantial feature"
+      },
+      {
+        "id": "write-rfc",
+        "label": "Write an RFC-style proposal with motivation, alternatives, and drawbacks"
+      },
+      {
+        "id": "land-feature",
+        "label": "Land a feature that touches multiple modules and ships in a release"
+      },
+      {
+        "id": "benchmark",
+        "label": "Profile a hot path and submit a measurable performance improvement with numbers"
+      },
+      {
+        "id": "security-policy",
+        "label": "Read a project's SECURITY.md and understand its disclosure process"
+      },
+      {
+        "id": "triage-issues",
+        "label": "Help triage the issue backlog: reproduce, label, and close stale duplicates"
+      },
+      {
+        "id": "review-regularly",
+        "label": "Review other contributors' PRs weekly for a full quarter"
+      },
+      {
+        "id": "release-notes",
+        "label": "Contribute to a release: changelog entries, migration notes, or upgrade docs"
+      },
+      {
+        "id": "conference-talk",
+        "label": "Submit a talk or lightning talk proposal to a community meetup or conference"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Feature RFC and implementation",
+        "description": "Choose a wanted feature in a project you know well, write the proposal, get consensus, then implement it end to end with docs and tests.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Performance optimisation with benchmarks",
+        "description": "Profile a library, find a bottleneck, and land an optimisation backed by reproducible benchmark results in the PR description.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Publish a well-engineered library",
+        "description": "Ship your own package with semantic versioning, typed API, CI matrix, docs site, changelog, and a security policy.",
+        "difficulty": "advanced"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Simple Made Easy",
+        "channel": "Strange Loop Conference",
+        "url": "https://www.youtube.com/watch?v=SxdOUGdseq4",
+        "length": "1h 1m"
+      },
+      {
+        "title": "Linus Torvalds on Git",
+        "channel": "Google Talks",
+        "url": "https://www.youtube.com/watch?v=4XpnKHJAok8",
+        "length": "1h 10m"
+      },
+      {
+        "title": "Software Design Patterns and Principles — Full Course",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=BJatgOiiht4",
+        "length": "3h 20m"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Best Practices for Maintainers",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/best-practices/"
+      },
+      {
+        "title": "The Next.js RFC process and contributing guide",
+        "source": "GitHub — vercel/next.js",
+        "url": "https://github.com/vercel/next.js/blob/canary/contributing.md"
+      },
+      {
+        "title": "Rust RFC process",
+        "source": "GitHub — rust-lang/rfcs",
+        "url": "https://github.com/rust-lang/rfcs"
+      }
+    ],
+    "repos": [
+      {
+        "name": "kubernetes/kubernetes",
+        "url": "https://github.com/kubernetes/kubernetes",
+        "description": "Container orchestration at scale. A mature SIG governance model and KEP proposal process — the best place to learn large-project engineering.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "rust-lang/rust",
+        "url": "https://github.com/rust-lang/rust",
+        "description": "The Rust compiler and standard library. Deep systems work with unusually thorough mentoring instructions on issues.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "pytorch/pytorch",
+        "url": "https://github.com/pytorch/pytorch",
+        "description": "Tensor and deep learning library. Performance-critical C++ and Python where profiling skills genuinely matter.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "grafana/grafana",
+        "url": "https://github.com/grafana/grafana",
+        "description": "Observability and dashboards. A large TypeScript and Go codebase with public architecture docs and design review culture.",
+        "goodFirstIssues": true
+      }
+    ]
+  },
+  {
+    "id": "open-source-contributor",
+    "order": 4,
+    "title": "Open Source Contributor",
+    "subtitle": "Build a public track record and get paid or credited for it",
+    "summary": "Turn scattered contributions into a recognised presence in one or two communities. This stage covers structured programs like GSoC, Outreachy, and LFX Mentorship, plus the softer work of communication, consistency, and reputation. The output is a portfolio that speaks for you in hiring conversations.",
+    "duration": "6-12 months",
+    "outcomes": [
+      "Be a recognised regular contributor with commit or triage privileges somewhere",
+      "Submit a competitive application to GSoC, Outreachy, or LFX Mentorship",
+      "Maintain a portfolio that clearly shows impact rather than commit counts",
+      "Communicate effectively across time zones and asynchronously",
+      "Turn open source work into interviews, sponsorship, or a job offer"
+    ],
+    "skills": [
+      "Writing strong program proposals and applications",
+      "Async communication and status updates",
+      "Public speaking at meetups and community calls",
+      "Technical writing: blogs, docs, tutorials",
+      "Time management across long-running contributions",
+      "Understanding open source licences and CLAs",
+      "Building a portfolio narrative around impact",
+      "Networking in community channels without spamming",
+      "Working publicly and handling public criticism"
+    ],
+    "checklist": [
+      {
+        "id": "choose-community",
+        "label": "Choose one or two communities and go deep instead of broad"
+      },
+      {
+        "id": "study-programs",
+        "label": "Study GSoC, Outreachy, and LFX Mentorship timelines and eligibility rules"
+      },
+      {
+        "id": "contribute-before-applying",
+        "label": "Contribute meaningfully to a target org months before its application window opens"
+      },
+      {
+        "id": "draft-proposal",
+        "label": "Draft a program proposal and get feedback from a project mentor"
+      },
+      {
+        "id": "public-writing",
+        "label": "Publish three technical posts about your contributions"
+      },
+      {
+        "id": "speak-publicly",
+        "label": "Give a talk at a local meetup or a project community call"
+      },
+      {
+        "id": "understand-licences",
+        "label": "Learn the practical differences between MIT, Apache-2.0, GPL, and AGPL"
+      },
+      {
+        "id": "portfolio-page",
+        "label": "Build a contributions page linking merged PRs, issues, talks, and writing"
+      },
+      {
+        "id": "seek-privileges",
+        "label": "Ask what it takes to earn triage or reviewer rights in your main project"
+      }
+    ],
+    "projects": [
+      {
+        "title": "GSoC or Outreachy proposal package",
+        "description": "Produce a full application: project proposal, timeline, deliverables, prior contributions list, and a communication plan with your mentor.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Public contributions portfolio site",
+        "description": "Build a site that aggregates your merged PRs, issues triaged, talks given, and posts written, with impact framed for hiring managers.",
+        "difficulty": "intermediate"
+      },
+      {
+        "title": "Long-form tutorial series",
+        "description": "Write a multi-part guide teaching newcomers how to contribute to the specific project you know best, and get it linked from its docs.",
+        "difficulty": "intermediate"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Google Summer of Code — Student and Contributor Guide",
+        "channel": "Google Open Source",
+        "url": "https://www.youtube.com/watch?v=uz1urhWuZjc",
+        "length": "23m"
+      },
+      {
+        "title": "How to Get Started in Open Source and Get Hired",
+        "channel": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=c6b6B9oN4Vg",
+        "length": "1h 5m"
+      },
+      {
+        "title": "Open Source Summit — Keynote Sessions Playlist",
+        "channel": "The Linux Foundation",
+        "url": "https://www.youtube.com/@LinuxfoundationOrg",
+        "length": "playlist"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Google Summer of Code — Contributor Guide",
+        "source": "Google Open Source",
+        "url": "https://google.github.io/gsocguides/student/"
+      },
+      {
+        "title": "Outreachy — Applicant Guide",
+        "source": "Outreachy",
+        "url": "https://www.outreachy.org/docs/applicant/"
+      },
+      {
+        "title": "Choose an open source license",
+        "source": "choosealicense.com",
+        "url": "https://choosealicense.com/"
+      }
+    ],
+    "repos": [
+      {
+        "name": "up-for-grabs/up-for-grabs.net",
+        "url": "https://github.com/up-for-grabs/up-for-grabs.net",
+        "description": "A curated index of projects with beginner-friendly issues, and itself an easy place to contribute project entries.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "cncf/mentoring",
+        "url": "https://github.com/cncf/mentoring",
+        "description": "The CNCF mentoring hub covering LFX Mentorship, GSoC, and Outreachy participation across cloud native projects.",
+        "goodFirstIssues": false
+      },
+      {
+        "name": "dgryski/awesome-consensus",
+        "url": "https://github.com/dgryski/awesome-consensus",
+        "description": "A deep reading list on distributed consensus — useful when your proposal needs real technical grounding.",
+        "goodFirstIssues": false
+      },
+      {
+        "name": "hacktoberfest/hacktoberfest-2022",
+        "url": "https://github.com/hacktoberfest/hacktoberfest-2022",
+        "description": "Reference material for Hacktoberfest participation rules and quality standards for event-driven contributions.",
+        "goodFirstIssues": false
+      }
+    ]
+  },
+  {
+    "id": "mentor",
+    "order": 5,
+    "title": "Mentor",
+    "subtitle": "Multiply your impact by growing other contributors",
+    "summary": "Mentoring is where your knowledge stops being personal and starts compounding. You learn to write issues people can actually start on, review code in a way that teaches rather than gatekeeps, and guide someone through their first months in a project. Your success metric shifts from your own PRs to other people's.",
+    "duration": "6-12 months",
+    "outcomes": [
+      "Write good first issues that newcomers can complete without hand-holding",
+      "Review pull requests in a way that teaches and keeps people coming back",
+      "Mentor at least one contributor from first PR to independent work",
+      "Run onboarding docs, office hours, or a community call",
+      "Serve as an official mentor in GSoC, Outreachy, or LFX Mentorship"
+    ],
+    "skills": [
+      "Writing mentored, self-contained issues",
+      "Empathetic and specific code review",
+      "Giving and receiving difficult feedback",
+      "Documentation and onboarding design",
+      "Facilitating meetings and community calls",
+      "Code of conduct enforcement basics",
+      "Recognising and preventing contributor drop-off",
+      "Pair programming and live debugging with others",
+      "Sponsoring people for more responsibility"
+    ],
+    "checklist": [
+      {
+        "id": "write-good-first-issues",
+        "label": "Write five good first issues with context, files to change, and acceptance criteria"
+      },
+      {
+        "id": "improve-onboarding",
+        "label": "Rewrite a project's CONTRIBUTING.md so a newcomer can get set up in under 30 minutes"
+      },
+      {
+        "id": "mentor-one-person",
+        "label": "Guide one new contributor from their first PR through to three merged PRs"
+      },
+      {
+        "id": "kind-reviews",
+        "label": "Practise reviews that explain the why, suggest concrete edits, and praise good work"
+      },
+      {
+        "id": "office-hours",
+        "label": "Host a recurring office hour or newcomer triage session"
+      },
+      {
+        "id": "read-coc",
+        "label": "Read the Contributor Covenant and your project's enforcement guidelines"
+      },
+      {
+        "id": "apply-as-mentor",
+        "label": "Volunteer as an official mentor for GSoC, Outreachy, or LFX Mentorship"
+      },
+      {
+        "id": "document-decisions",
+        "label": "Document recurring review feedback as a style or architecture guide"
+      },
+      {
+        "id": "hand-off-work",
+        "label": "Deliberately hand a task you could do quickly to a newer contributor instead"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Contributor onboarding overhaul",
+        "description": "Audit a project's onboarding path, rewrite the setup docs, add a troubleshooting section, and measure time-to-first-PR before and after.",
+        "difficulty": "intermediate"
+      },
+      {
+        "title": "Mentored issue program",
+        "description": "Create a labelled batch of mentored issues with scoped instructions, then shepherd each claimant through review to merge.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Community newcomer workshop",
+        "description": "Run a live workshop that takes attendees from a fork to a merged PR in one session, and publish the materials openly.",
+        "difficulty": "intermediate"
+      }
+    ],
+    "videos": [
+      {
+        "title": "How to Do Code Reviews Like a Human",
+        "channel": "GOTO Conferences",
+        "url": "https://www.youtube.com/watch?v=0t4_MfHgb_A",
+        "length": "42m"
+      },
+      {
+        "title": "The Art of Code Comments",
+        "channel": "Strange Loop Conference",
+        "url": "https://www.youtube.com/watch?v=yhF7OmuIILc",
+        "length": "27m"
+      },
+      {
+        "title": "Building Welcoming Open Source Communities",
+        "channel": "The Linux Foundation",
+        "url": "https://www.youtube.com/@LinuxfoundationOrg",
+        "length": "playlist"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Building Welcoming Communities",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/building-community/"
+      },
+      {
+        "title": "Google Summer of Code — Mentor Guide",
+        "source": "Google Open Source",
+        "url": "https://google.github.io/gsocguides/mentor/"
+      },
+      {
+        "title": "Contributor Covenant Code of Conduct",
+        "source": "Contributor Covenant",
+        "url": "https://www.contributor-covenant.org/version/2/1/code_of_conduct/"
+      }
+    ],
+    "repos": [
+      {
+        "name": "kubernetes/community",
+        "url": "https://github.com/kubernetes/community",
+        "description": "How the Kubernetes community governs, mentors, and onboards — the reference implementation for large-scale mentoring programs.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "cncf/mentoring",
+        "url": "https://github.com/cncf/mentoring",
+        "description": "CNCF mentoring materials including mentor handbooks, project intake templates, and program retrospectives.",
+        "goodFirstIssues": false
+      },
+      {
+        "name": "github/docs",
+        "url": "https://github.com/github/docs",
+        "description": "GitHub's own documentation repo — an excellent place to practise reviewing and mentoring documentation contributions.",
+        "goodFirstIssues": true
+      }
+    ]
+  },
+  {
+    "id": "maintainer",
+    "order": 6,
+    "title": "Maintainer",
+    "subtitle": "Own a project's health, governance, and sustainability",
+    "summary": "As a maintainer you are accountable for a project's direction, releases, security, and community — often with limited time and unlimited requests. This stage covers governance, funding, licensing, security response, and the boundaries you need to avoid burnout. The hardest skills here are saying no and building a succession plan.",
+    "duration": "Ongoing",
+    "outcomes": [
+      "Run a release process with changelogs, versioning, and upgrade guidance",
+      "Set and enforce project scope, saying no without damaging the community",
+      "Handle security reports and coordinate responsible disclosure",
+      "Establish governance and add co-maintainers so the project outlives you",
+      "Fund or sponsor the work sustainably and protect your own capacity"
+    ],
+    "skills": [
+      "Project governance and decision-making models",
+      "Release management and semantic versioning",
+      "Security vulnerability triage and CVE coordination",
+      "Licensing, CLAs, DCO, and trademark basics",
+      "Supply chain security: SBOMs, signing, dependency policy",
+      "Issue triage automation and bots",
+      "Funding: GitHub Sponsors, Open Collective, foundations",
+      "Setting boundaries and preventing burnout",
+      "Recruiting and onboarding co-maintainers",
+      "Deprecating and archiving projects gracefully"
+    ],
+    "checklist": [
+      {
+        "id": "write-governance",
+        "label": "Publish a GOVERNANCE.md explaining who decides what and how"
+      },
+      {
+        "id": "security-md",
+        "label": "Add a SECURITY.md with a private reporting channel and response expectations"
+      },
+      {
+        "id": "release-process",
+        "label": "Document and automate the release process end to end"
+      },
+      {
+        "id": "triage-automation",
+        "label": "Set up labels, templates, and bots so triage does not depend on you being awake"
+      },
+      {
+        "id": "scope-doc",
+        "label": "Write down what the project will never do, and link it when declining requests"
+      },
+      {
+        "id": "add-comaintainer",
+        "label": "Recruit at least one co-maintainer and give them real merge rights"
+      },
+      {
+        "id": "funding",
+        "label": "Set up a funding path: GitHub Sponsors, Open Collective, or a foundation home"
+      },
+      {
+        "id": "burnout-plan",
+        "label": "Define your working boundaries publicly, including response-time expectations"
+      },
+      {
+        "id": "succession",
+        "label": "Write a succession plan covering what happens if you step away"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Full project health audit",
+        "description": "Bring a repository you maintain up to standard: README, LICENSE, CONTRIBUTING, SECURITY, GOVERNANCE, CODE_OF_CONDUCT, and automated releases.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Supply chain hardening",
+        "description": "Add dependency review, pinned actions, signed releases, and an SBOM to a project, and document the threat model you are addressing.",
+        "difficulty": "advanced"
+      },
+      {
+        "title": "Sustainability plan",
+        "description": "Design and publish a funding and maintenance plan: sponsorship tiers, paid support boundaries, co-maintainer roles, and an archival policy.",
+        "difficulty": "advanced"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Open Source Maintainer Burnout — Community Panel",
+        "channel": "GitHub",
+        "url": "https://www.youtube.com/@GitHub",
+        "length": "playlist"
+      },
+      {
+        "title": "Securing the Open Source Software Supply Chain",
+        "channel": "The Linux Foundation",
+        "url": "https://www.youtube.com/@LinuxfoundationOrg",
+        "length": "playlist"
+      },
+      {
+        "title": "The Hidden Cost of Free Software",
+        "channel": "Strange Loop Conference",
+        "url": "https://www.youtube.com/@StrangeLoopConf",
+        "length": "playlist"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Best Practices for Maintainers",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/best-practices/"
+      },
+      {
+        "title": "Getting Paid for Open Source Work",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/getting-paid/"
+      },
+      {
+        "title": "Leadership and Governance",
+        "source": "Open Source Guides",
+        "url": "https://opensource.guide/leadership-and-governance/"
+      }
+    ],
+    "repos": [
+      {
+        "name": "ossf/scorecard",
+        "url": "https://github.com/ossf/scorecard",
+        "description": "OpenSSF Scorecard automatically assesses open source project health and security practices — run it on your own repo.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "ossf/wg-best-practices-os-developers",
+        "url": "https://github.com/ossf/wg-best-practices-os-developers",
+        "description": "OpenSSF working group producing concrete guides on secure development, supply chain, and maintainer practices.",
+        "goodFirstIssues": true
+      },
+      {
+        "name": "todogroup/ospology",
+        "url": "https://github.com/todogroup/ospology",
+        "description": "The TODO Group's collected knowledge on running open source program offices, governance, and policy.",
+        "goodFirstIssues": false
+      },
+      {
+        "name": "github/opensource.guide",
+        "url": "https://github.com/github/opensource.guide",
+        "description": "The source repository behind opensource.guide — canonical guidance on maintaining, funding, and governing projects.",
+        "goodFirstIssues": true
+      }
+    ]
+  }
+]
