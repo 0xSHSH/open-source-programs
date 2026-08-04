@@ -1,0 +1,1572 @@
+[
+  {
+    "id": "google-summer-of-code",
+    "title": "Google Summer of Code",
+    "organization": "Google",
+    "description": "The original and largest global open source mentorship program. Contributors write a project proposal for a participating open source organization and are paid a stipend to work on it for 12 to 22 weeks under the guidance of experienced mentors.",
+    "stipend": "$1,500 - $6,600",
+    "stipendMin": 1500,
+    "stipendMax": 6600,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "18+ years, open to all newcomers to open source (students and non-students)",
+    "duration": "12-22 weeks (most projects 12 weeks)",
+    "applicationLink": "https://summerofcode.withgoogle.com/",
+    "website": "https://summerofcode.withgoogle.com/",
+    "deadline": "Contributor applications closed Mar 31, 2026 - 2027 round opens January",
+    "deadlineDate": "2027-03-31",
+    "cadence": "Annual (Jan - Nov)",
+    "status": "closed",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": true,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "global"
+    ],
+    "tags": [
+      "flagship",
+      "paid",
+      "proposal-based",
+      "mentored"
+    ],
+    "technologies": [
+      "C++",
+      "Python",
+      "JavaScript",
+      "Rust",
+      "Go",
+      "Java",
+      "Kotlin"
+    ],
+    "organizationsCount": 185,
+    "acceptanceNote": "Highly competitive: strong pre-application contributions matter more than the proposal alone.",
+    "events": [
+      {
+        "id": "gsoc-2026-org-apps",
+        "label": "Organization applications",
+        "date": "2026-01-19",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2026-contrib-open",
+        "label": "Contributor applications open",
+        "date": "2026-03-16",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2026-contrib-close",
+        "label": "Contributor applications close",
+        "date": "2026-03-31",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2026-accepted",
+        "label": "Accepted projects announced",
+        "date": "2026-05-08",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2026-coding",
+        "label": "Coding period begins",
+        "date": "2026-05-25",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2026-final",
+        "label": "Final submissions and evaluations",
+        "date": "2026-11-02",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "gsoc-2027-orgs",
+        "label": "2027 organization applications expected",
+        "date": "2027-01-18",
+        "type": "application_open",
+        "confirmed": false
+      },
+      {
+        "id": "gsoc-2027-contrib",
+        "label": "2027 contributor applications expected",
+        "date": "2027-03-15",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "outreachy",
+    "title": "Outreachy",
+    "organization": "Software Freedom Conservancy",
+    "description": "Paid, remote, three month internships in free and open source software for people subject to systemic bias and under-representation in tech. Two cohorts run every year and no prior open source experience is required.",
+    "stipend": "$7,000",
+    "stipendMin": 7000,
+    "stipendMax": 7000,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "People facing under-representation or systemic bias in tech in their country; students and non-students",
+    "duration": "3 months (Dec-Mar and May-Aug cohorts)",
+    "applicationLink": "https://www.outreachy.org/apply/",
+    "website": "https://www.outreachy.org/",
+    "deadline": "Initial applications for the Dec 2026 - Mar 2027 cohort close mid-August 2026",
+    "deadlineDate": "2026-08-17",
+    "cadence": "Two cohorts annually",
+    "status": "open",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": true,
+    "categories": [
+      "internship",
+      "stipend",
+      "underrepresented"
+    ],
+    "tags": [
+      "underrepresented",
+      "paid",
+      "no-experience-needed",
+      "mentored"
+    ],
+    "technologies": [
+      "Python",
+      "JavaScript",
+      "Django",
+      "Linux",
+      "Documentation"
+    ],
+    "acceptanceNote": "Applications are reviewed as they arrive - apply in the first days of the window.",
+    "events": [
+      {
+        "id": "outreachy-dec26-open",
+        "label": "Initial applications open",
+        "date": "2026-08-03",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-close",
+        "label": "Initial applications close",
+        "date": "2026-08-17",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-contrib",
+        "label": "Contribution period opens",
+        "date": "2026-09-15",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-final",
+        "label": "Final applications due",
+        "date": "2026-10-15",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-interns",
+        "label": "Interns announced",
+        "date": "2026-10-27",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-start",
+        "label": "Internships begin",
+        "date": "2026-12-07",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-dec26-end",
+        "label": "Internships end",
+        "date": "2027-03-05",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-may27-open",
+        "label": "May 2027 cohort applications expected",
+        "date": "2027-02-02",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "mlh-fellowship",
+    "title": "MLH Fellowship",
+    "organization": "Major League Hacking",
+    "description": "A 12 week remote internship alternative where fellows work in small pods with a mentor on open source or partner projects. Multiple batches run every year with rolling admissions and an educational stipend.",
+    "stipend": "Educational stipend ($1,000 - $5,000)",
+    "stipendMin": 1000,
+    "stipendMax": 5000,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide, some regional restrictions)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "18+, students and recent graduates, 20+ hours per week commitment",
+    "duration": "12 weeks",
+    "applicationLink": "https://fellowship.mlh.com/apply",
+    "website": "https://fellowship.mlh.com/",
+    "deadline": "Fall 2026 batch applications close Aug 31, 2026",
+    "deadlineDate": "2026-08-31",
+    "cadence": "Multiple batches per year",
+    "status": "open",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": true,
+    "categories": [
+      "fellowship",
+      "stipend",
+      "cohort"
+    ],
+    "tags": [
+      "cohort-based",
+      "paid",
+      "pod-mentorship",
+      "interview-required"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Python",
+      "React",
+      "Go",
+      "Cloud"
+    ],
+    "acceptanceNote": "Two interview rounds: behavioural plus a technical walkthrough of your own code.",
+    "events": [
+      {
+        "id": "mlh-fall26-deadline",
+        "label": "Fall 2026 application deadline",
+        "date": "2026-08-31",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "mlh-fall26-start",
+        "label": "Fall 2026 batch begins",
+        "date": "2026-09-14",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "mlh-fall26-end",
+        "label": "Fall 2026 batch ends",
+        "date": "2026-12-04",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "mlh-winter27",
+        "label": "Winter 2027 batch expected",
+        "date": "2027-01-11",
+        "type": "program_start",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "lfx-mentorship",
+    "title": "LFX Mentorship",
+    "organization": "Linux Foundation",
+    "description": "The Linux Foundation runs three mentorship terms every year across CNCF, Kubernetes, Node.js, PyTorch, OpenSSF and hundreds of other projects. Mentees work 12 weeks on a scoped project and are paid in two stipend instalments.",
+    "stipend": "$3,000 - $6,600 (region based)",
+    "stipendMin": 3000,
+    "stipendMax": 6600,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all - 18+, no student status required",
+    "duration": "12 weeks per term (3 terms per year)",
+    "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
+    "website": "https://docs.linuxfoundation.org/lfx/mentorship",
+    "deadline": "2026 Term 3 mentee applications close Aug 18, 2026 (18:00 UTC)",
+    "deadlineDate": "2026-08-18",
+    "cadence": "3 terms per year (Mar-May, Jun-Aug, Sep-Nov)",
+    "status": "open",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": true,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "cloud-native"
+    ],
+    "tags": [
+      "cncf",
+      "kubernetes",
+      "paid",
+      "three-terms"
+    ],
+    "technologies": [
+      "Go",
+      "Kubernetes",
+      "Rust",
+      "Python",
+      "eBPF",
+      "Prometheus"
+    ],
+    "acceptanceNote": "Engage in the project Slack and pick up a starter issue before applying.",
+    "events": [
+      {
+        "id": "lfx-t3-proposals",
+        "label": "Term 3 project proposals",
+        "date": "2026-07-01",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-open",
+        "label": "Term 3 mentee applications open",
+        "date": "2026-08-03",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-close",
+        "label": "Term 3 mentee applications close",
+        "date": "2026-08-18",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-review",
+        "label": "Application review period",
+        "date": "2026-08-19",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-notify",
+        "label": "Selection notifications",
+        "date": "2026-09-02",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-start",
+        "label": "Term 3 begins",
+        "date": "2026-09-07",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-t3-end",
+        "label": "Term 3 ends",
+        "date": "2026-11-27",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-2027-t1",
+        "label": "2027 Term 1 applications expected",
+        "date": "2027-01-19",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "lf-decentralized-trust-mentorship",
+    "title": "LF Decentralized Trust Mentorship",
+    "organization": "LF Decentralized Trust / LFX",
+    "description": "Mentorship program for Hyperledger and other decentralized trust projects, delivered through the LFX Mentorship platform with multiple terms each year.",
+    "stipend": "Stipend provided (via LFX)",
+    "stipendMin": 3000,
+    "stipendMax": 6600,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all, 18+",
+    "duration": "12 weeks per term",
+    "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
+    "website": "https://www.lfdecentralizedtrust.org/",
+    "deadline": "Follows LFX term windows - Term 3 applications close Aug 18, 2026",
+    "deadlineDate": "2026-08-18",
+    "cadence": "Multiple terms yearly",
+    "status": "open",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "blockchain"
+    ],
+    "tags": [
+      "hyperledger",
+      "blockchain",
+      "paid",
+      "lfx"
+    ],
+    "technologies": [
+      "Go",
+      "Rust",
+      "Java",
+      "Solidity",
+      "TypeScript"
+    ],
+    "events": [
+      {
+        "id": "ldt-t3-close",
+        "label": "Term 3 applications close",
+        "date": "2026-08-18",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "ldt-t3-start",
+        "label": "Term 3 begins",
+        "date": "2026-09-07",
+        "type": "program_start",
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "id": "open-mainframe-mentorship",
+    "title": "Open Mainframe Project Mentorship",
+    "organization": "Open Mainframe Project (Linux Foundation)",
+    "description": "Paid mentorships on mainframe open source projects such as Zowe, COBOL Programming Course and Feilong. Spring, Summer and Fall cycles run through LFX Mentorship.",
+    "stipend": "Stipend provided",
+    "stipendMin": 3000,
+    "stipendMax": 6000,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "University students 18+ interested in Linux, mainframe, COBOL, Zowe and open source development",
+    "duration": "12 weeks (Spring, Summer, Fall cycles)",
+    "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
+    "website": "https://www.openmainframeproject.org/projects/mentorship-program",
+    "deadline": "Fall cycle applications close with LFX Term 3 on Aug 18, 2026",
+    "deadlineDate": "2026-08-18",
+    "cadence": "Spring, Summer and Fall cycles",
+    "status": "open",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "mainframe",
+      "zowe",
+      "cobol",
+      "paid"
+    ],
+    "technologies": [
+      "COBOL",
+      "Java",
+      "JavaScript",
+      "Python",
+      "Linux",
+      "z/OS"
+    ],
+    "events": [
+      {
+        "id": "omp-fall26-close",
+        "label": "Fall cycle applications close",
+        "date": "2026-08-18",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "omp-fall26-start",
+        "label": "Fall cycle begins",
+        "date": "2026-09-07",
+        "type": "program_start",
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "id": "summer-of-bitcoin",
+    "title": "Summer of Bitcoin",
+    "organization": "Summer of Bitcoin",
+    "description": "A global summer internship program introducing university students to Bitcoin open source development and design. Includes a challenge bootcamp, a proposal round and a paid mentored internship.",
+    "stipend": "~$6,600 (paid in bitcoin)",
+    "stipendMin": 6600,
+    "stipendMax": 6600,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "University students (developer and designer tracks)",
+    "duration": "~12 weeks (Jun - Aug)",
+    "applicationLink": "https://www.summerofbitcoin.org/apply",
+    "website": "https://www.summerofbitcoin.org/",
+    "deadline": "2027 applications expected to open December 2026 (2026 round closed Feb 15)",
+    "deadlineDate": "2027-02-15",
+    "cadence": "Annual (Feb applications, summer internship)",
+    "status": "upcoming",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": true,
+    "categories": [
+      "internship",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "bitcoin",
+      "bootcamp",
+      "paid",
+      "proposal-based"
+    ],
+    "technologies": [
+      "C++",
+      "Rust",
+      "Bitcoin Core",
+      "Figma",
+      "TypeScript"
+    ],
+    "acceptanceNote": "The bootcamp challenges carry as much weight as the proposal itself.",
+    "events": [
+      {
+        "id": "sob-2026-close",
+        "label": "2026 applications closed",
+        "date": "2026-02-15",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "sob-2026-bootcamp",
+        "label": "Challenge bootcamp",
+        "date": "2026-02-16",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "sob-2026-proposals",
+        "label": "Project proposals due",
+        "date": "2026-04-20",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "sob-2027-open",
+        "label": "2027 applications expected to open",
+        "date": "2026-12-15",
+        "type": "application_open",
+        "confirmed": false
+      },
+      {
+        "id": "sob-2027-close",
+        "label": "2027 application deadline expected",
+        "date": "2027-02-15",
+        "type": "application_close",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "season-of-kde",
+    "title": "Season of KDE",
+    "organization": "KDE",
+    "description": "KDE's own mentoring program for contributors who want to work on a KDE project outside of GSoC. Projects include Plasma, Krita, Kdenlive and KDE applications, with a lighter time commitment than GSoC.",
+    "stipend": "Stipend provided",
+    "stipendMin": 500,
+    "stipendMax": 1500,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Students and newcomers to KDE development",
+    "duration": "~8 weeks (Jan - Mar)",
+    "applicationLink": "https://season.kde.org/",
+    "website": "https://community.kde.org/SoK",
+    "deadline": "2027 applications expected around Jan 14, 2027",
+    "deadlineDate": "2027-01-14",
+    "cadence": "Annual (Jan - Mar)",
+    "status": "upcoming",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "kde",
+      "qt",
+      "desktop",
+      "beginner-friendly"
+    ],
+    "technologies": [
+      "C++",
+      "Qt",
+      "QML",
+      "Python",
+      "CMake"
+    ],
+    "events": [
+      {
+        "id": "sok-2026-close",
+        "label": "2026 applications closed",
+        "date": "2026-01-14",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "sok-2026-work",
+        "label": "2026 work period",
+        "date": "2026-01-23",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "sok-2026-end",
+        "label": "2026 work period ends",
+        "date": "2026-03-20",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "sok-2027-close",
+        "label": "2027 applications expected",
+        "date": "2027-01-14",
+        "type": "application_close",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "igalia-coding-experience",
+    "title": "Igalia Coding Experience",
+    "organization": "Igalia",
+    "description": "A paid, part-time introduction to working on large upstream open source projects such as Chromium, WebKit, Mesa and the Linux graphics stack, mentored by Igalia engineers.",
+    "stipend": "~$7,000",
+    "stipendMin": 7000,
+    "stipendMax": 7000,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all, with priority for people from under-represented groups in tech",
+    "duration": "450 hours part-time (typically 6-12 months)",
+    "applicationLink": "https://www.igalia.com/coding-experience/",
+    "website": "https://www.igalia.com/coding-experience/",
+    "deadline": "Rolling / periodic openings - check the site for the current round",
+    "deadlineDate": null,
+    "cadence": "Rolling with periodic rounds",
+    "status": "rolling",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": true,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "browsers"
+    ],
+    "tags": [
+      "chromium",
+      "webkit",
+      "graphics",
+      "paid",
+      "part-time"
+    ],
+    "technologies": [
+      "C++",
+      "JavaScript",
+      "WebKit",
+      "Chromium",
+      "Mesa",
+      "Rust"
+    ],
+    "events": [
+      {
+        "id": "igalia-rolling",
+        "label": "Rolling applications - periodic rounds",
+        "date": "2026-09-01",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "code-for-govtech",
+    "title": "Code for GovTech (C4GT)",
+    "organization": "Code for GovTech",
+    "description": "India's digital public goods mentoring program. Contributors work on open source products used by governments and NGOs, with a dedicated mentoring track and community sprints.",
+    "stipend": "Stipend provided (varies by track)",
+    "stipendMin": 500,
+    "stipendMax": 2500,
+    "paid": true,
+    "currency": "INR",
+    "location": "Remote (India focused, open globally)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Students, working professionals and tech enthusiasts",
+    "duration": "3 months (typically summer cycle)",
+    "applicationLink": "https://www.codeforgovtech.in/",
+    "website": "https://www.codeforgovtech.in/",
+    "deadline": "Annual cycle - 2027 dates announced early in the year",
+    "deadlineDate": "2027-03-31",
+    "cadence": "Annual, dates vary by year",
+    "status": "upcoming",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "civic-tech"
+    ],
+    "tags": [
+      "digital-public-goods",
+      "india",
+      "civic-tech",
+      "paid"
+    ],
+    "technologies": [
+      "Java",
+      "Python",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Android"
+    ],
+    "events": [
+      {
+        "id": "c4gt-2027",
+        "label": "2027 cycle applications expected",
+        "date": "2027-04-01",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "djangonaut-space",
+    "title": "Djangonaut Space",
+    "organization": "Djangonaut Space",
+    "description": "A free, eight week group mentoring program that turns Django users into Django contributors. Djangonauts work with a navigator on real Django tickets and community processes.",
+    "stipend": "Unpaid (community program)",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Django users who want to become contributors",
+    "duration": "8 weeks",
+    "applicationLink": "https://djangonaut.space/",
+    "website": "https://djangonaut.space/",
+    "deadline": "Multiple sessions per year - applications announced on the site and Django forum",
+    "deadlineDate": null,
+    "cadence": "Multiple 8-week sessions yearly",
+    "status": "rolling",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "community",
+      "python"
+    ],
+    "tags": [
+      "django",
+      "python",
+      "group-mentoring",
+      "free"
+    ],
+    "technologies": [
+      "Python",
+      "Django",
+      "pytest",
+      "HTML"
+    ],
+    "events": [
+      {
+        "id": "djangonaut-session",
+        "label": "Next session applications expected",
+        "date": "2026-11-01",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "european-summer-of-code",
+    "title": "European Summer of Code",
+    "organization": "European Summer of Code",
+    "description": "A European alternative to GSoC connecting contributors with open source organisations across Europe, run in batches with stipends or paid internship placements.",
+    "stipend": "Stipends available / paid internship possible",
+    "stipendMin": 1000,
+    "stipendMax": 5000,
+    "paid": true,
+    "currency": "EUR",
+    "location": "Remote and hybrid (Europe focused, open worldwide)",
+    "locationType": "hybrid",
+    "worldwide": true,
+    "eligibility": "Open worldwide, especially contributors new to open source",
+    "duration": "Batch based (10-14 weeks)",
+    "applicationLink": "https://europeansummerofcode.eu/",
+    "website": "https://europeansummerofcode.eu/",
+    "deadline": "Batch 1 and Batch 2 windows run Feb - Apr each year",
+    "deadlineDate": "2027-03-18",
+    "cadence": "Two batches per year",
+    "status": "upcoming",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "europe"
+    ],
+    "tags": [
+      "europe",
+      "batches",
+      "paid",
+      "newcomer-friendly"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Python",
+      "C",
+      "Rust",
+      "Go"
+    ],
+    "events": [
+      {
+        "id": "esoc-b1",
+        "label": "Batch 1 applications",
+        "date": "2026-02-18",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "esoc-b2",
+        "label": "Batch 2 applications",
+        "date": "2026-03-19",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "esoc-start",
+        "label": "Batch 1 projects start",
+        "date": "2026-04-15",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "esoc-2027",
+        "label": "2027 batches expected",
+        "date": "2027-02-17",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "fossasia-internship",
+    "title": "FOSSASIA Internship",
+    "organization": "FOSSASIA",
+    "description": "Project based internships and mentorships across FOSSASIA's open source ecosystem, including SUSI.AI, Open Event, badgemagic and hardware projects. Contributors join year round.",
+    "stipend": "Varies by project and sponsor",
+    "stipendMin": 0,
+    "stipendMax": 3000,
+    "paid": false,
+    "currency": "USD",
+    "location": "Remote (worldwide) with Asian community events",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all",
+    "duration": "Rolling / project based",
+    "applicationLink": "https://fossasia.org/internship/",
+    "website": "https://fossasia.org/",
+    "deadline": "Rolling applications",
+    "deadlineDate": null,
+    "cadence": "Rolling",
+    "status": "rolling",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "internship",
+      "community",
+      "asia"
+    ],
+    "tags": [
+      "asia",
+      "rolling",
+      "project-based",
+      "beginner-friendly"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Flutter",
+      "Python",
+      "Kotlin",
+      "Docker"
+    ],
+    "events": [
+      {
+        "id": "fossasia-rolling",
+        "label": "Rolling applications open",
+        "date": "2026-08-04",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "fossee-summer-fellowship",
+    "title": "FOSSEE Summer Fellowship",
+    "organization": "FOSSEE, IIT Bombay",
+    "description": "India's FOSSEE project at IIT Bombay runs a summer fellowship where students contribute to open source scientific and engineering software such as OpenFOAM, Scilab, eSim and Python tooling.",
+    "stipend": "Stipend provided",
+    "stipendMin": 100,
+    "stipendMax": 1200,
+    "paid": true,
+    "currency": "INR",
+    "location": "Remote (primarily India)",
+    "locationType": "remote",
+    "worldwide": false,
+    "eligibility": "Students, primarily from Indian institutions",
+    "duration": "2-3 months (summer)",
+    "applicationLink": "https://fossee.in/fellowship",
+    "website": "https://fossee.in/",
+    "deadline": "Annual summer fellowship - screening tasks published in Feb/Mar",
+    "deadlineDate": "2027-03-15",
+    "cadence": "Annual (summer)",
+    "status": "upcoming",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "fellowship",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "india",
+      "scientific-computing",
+      "students",
+      "paid"
+    ],
+    "technologies": [
+      "Python",
+      "Scilab",
+      "OpenFOAM",
+      "eSim",
+      "Arduino"
+    ],
+    "events": [
+      {
+        "id": "fossee-2027",
+        "label": "2027 screening tasks expected",
+        "date": "2027-02-15",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "fsf-internship",
+    "title": "Free Software Foundation Internship",
+    "organization": "Free Software Foundation",
+    "description": "Remote internships with the FSF working on free software campaigns, licensing, sysadmin and web development. Interns are mentored by FSF staff and work on genuinely public interest software.",
+    "stipend": "Volunteer / small stipend for some roles",
+    "stipendMin": 0,
+    "stipendMax": 1500,
+    "paid": false,
+    "currency": "USD",
+    "location": "Remote or Boston, MA",
+    "locationType": "hybrid",
+    "worldwide": true,
+    "eligibility": "Students and members of the public who support free software",
+    "duration": "Flexible (semester based)",
+    "applicationLink": "https://www.fsf.org/volunteer/internships",
+    "website": "https://www.fsf.org/",
+    "deadline": "Rolling applications with semester intakes",
+    "deadlineDate": null,
+    "cadence": "Rolling",
+    "status": "rolling",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "internship",
+      "community",
+      "advocacy"
+    ],
+    "tags": [
+      "free-software",
+      "licensing",
+      "advocacy",
+      "rolling"
+    ],
+    "technologies": [
+      "Python",
+      "Perl",
+      "GNU/Linux",
+      "Django"
+    ],
+    "events": [
+      {
+        "id": "fsf-rolling",
+        "label": "Rolling applications open",
+        "date": "2026-08-04",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "kubernetes-release-shadow",
+    "title": "Kubernetes Release Shadow Program",
+    "organization": "Kubernetes SIG Release",
+    "description": "Shadow a Kubernetes release team lead for a full release cycle and learn how one of the largest open source projects ships. Roles cover release notes, comms, docs, enhancements and CI signal.",
+    "stipend": "Unpaid (high impact experience)",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to Kubernetes contributors, newcomers welcome for some roles",
+    "duration": "~13 weeks per release cycle",
+    "applicationLink": "https://github.com/kubernetes/sig-release",
+    "website": "https://www.kubernetes.dev/",
+    "deadline": "Applications open at the start of each release cycle (3 per year)",
+    "deadlineDate": null,
+    "cadence": "Every Kubernetes release cycle",
+    "status": "rolling",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "community",
+      "cloud-native"
+    ],
+    "tags": [
+      "kubernetes",
+      "release-engineering",
+      "cncf",
+      "unpaid"
+    ],
+    "technologies": [
+      "Go",
+      "Kubernetes",
+      "GitHub Actions",
+      "Prow",
+      "Markdown"
+    ],
+    "events": [
+      {
+        "id": "k8s-shadow-next",
+        "label": "Next release cycle applications expected",
+        "date": "2026-09-01",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "linux-kernel-mentorship",
+    "title": "Linux Kernel Mentorship Program",
+    "organization": "Linux Foundation / Kernel Community",
+    "description": "Structured mentorship for aspiring Linux kernel developers, run through LFX with a self paced bootcamp followed by mentored kernel contributions in driver, subsystem and testing work.",
+    "stipend": "Stipend provided (via LFX)",
+    "stipendMin": 3000,
+    "stipendMax": 6600,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all with solid C and Linux fundamentals",
+    "duration": "12 weeks per term (aligns with LFX terms)",
+    "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
+    "website": "https://wiki.linuxfoundation.org/lkmp",
+    "deadline": "Aligns with LFX terms - Fall term applications close Aug 18, 2026",
+    "deadlineDate": "2026-08-18",
+    "cadence": "3 terms per year",
+    "status": "open",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": true,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "systems"
+    ],
+    "tags": [
+      "linux-kernel",
+      "c",
+      "systems",
+      "paid"
+    ],
+    "technologies": [
+      "C",
+      "Linux",
+      "Git",
+      "QEMU",
+      "Assembly"
+    ],
+    "acceptanceNote": "Complete the LKMP self paced bootcamp and send a first patch before applying.",
+    "events": [
+      {
+        "id": "lkmp-fall26-close",
+        "label": "Fall term applications close",
+        "date": "2026-08-18",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "lkmp-fall26-start",
+        "label": "Fall term begins",
+        "date": "2026-09-07",
+        "type": "program_start",
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "id": "nexus-spring-of-code",
+    "title": "Nexus Spring of Code",
+    "organization": "Nexus",
+    "description": "A 45 day open source program pairing contributors with maintainers for focused, real world project work with mentorship and a stipend for selected participants.",
+    "stipend": "Stipend provided",
+    "stipendMin": 200,
+    "stipendMax": 1500,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Contributors interested in real world open source work",
+    "duration": "45 days",
+    "applicationLink": "https://nsoc.tech/",
+    "website": "https://nsoc.tech/",
+    "deadline": "Dates vary by season - watch the official site and community channels",
+    "deadlineDate": null,
+    "cadence": "Seasonal",
+    "status": "rolling",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "community"
+    ],
+    "tags": [
+      "short-program",
+      "paid",
+      "beginner-friendly"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Python",
+      "React",
+      "Node.js"
+    ],
+    "events": [
+      {
+        "id": "nsoc-next",
+        "label": "Next cohort applications expected",
+        "date": "2027-01-15",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "open-source-research-experience",
+    "title": "Open Source Research Experience (OSRE)",
+    "organization": "OSPO, UC Santa Cruz",
+    "description": "A summer research program run by the UC Santa Cruz Open Source Program Office matching students with mentors on open source research projects, often alongside GSoC and other sponsorship cycles.",
+    "stipend": "Varies / sponsored opportunities available",
+    "stipendMin": 0,
+    "stipendMax": 6000,
+    "paid": true,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Undergraduate and graduate students interested in open source research",
+    "duration": "~10-12 weeks (summer)",
+    "applicationLink": "https://ucsc-ospo.github.io/osre/",
+    "website": "https://ucsc-ospo.github.io/",
+    "deadline": "Project proposals published in winter for the following summer",
+    "deadlineDate": "2027-02-28",
+    "cadence": "Annual (summer)",
+    "status": "upcoming",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": false,
+    "categories": [
+      "research",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "research",
+      "academic",
+      "summer",
+      "paid"
+    ],
+    "technologies": [
+      "Python",
+      "C++",
+      "Jupyter",
+      "Linux",
+      "Kubernetes"
+    ],
+    "events": [
+      {
+        "id": "osre-2027",
+        "label": "2027 project list expected",
+        "date": "2026-12-01",
+        "type": "other",
+        "confirmed": false
+      },
+      {
+        "id": "osre-2027-apply",
+        "label": "2027 applications expected",
+        "date": "2027-02-28",
+        "type": "application_close",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "sktime-mentoring",
+    "title": "sktime Mentoring Program",
+    "organization": "sktime",
+    "description": "Mentored contribution rounds for sktime, the open source time series machine learning library. Great entry point into scientific Python and ML library maintenance.",
+    "stipend": "Varies / may be paid depending on round",
+    "stipendMin": 0,
+    "stipendMax": 3000,
+    "paid": false,
+    "currency": "USD",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Contributors interested in time series ML and open source",
+    "duration": "Varies by round (typically 8-12 weeks)",
+    "applicationLink": "https://www.sktime.net/en/stable/get_involved/mentoring.html",
+    "website": "https://www.sktime.net/",
+    "deadline": "Rolling and seasonal mentoring rounds",
+    "deadlineDate": null,
+    "cadence": "Rolling / seasonal",
+    "status": "rolling",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "community",
+      "machine-learning"
+    ],
+    "tags": [
+      "python",
+      "machine-learning",
+      "time-series",
+      "scientific-python"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "pandas",
+      "NumPy",
+      "pytest"
+    ],
+    "events": [
+      {
+        "id": "sktime-next",
+        "label": "Next mentoring round expected",
+        "date": "2026-10-01",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "ospp",
+    "title": "Open Source Promotion Plan (OSPP)",
+    "organization": "ISCAS / OSPP",
+    "description": "A summer program funded by the Institute of Software, Chinese Academy of Sciences, where students worldwide are paid to complete scoped tasks in established open source communities.",
+    "stipend": "8,000 - 12,000 CNY",
+    "stipendMin": 1100,
+    "stipendMax": 1700,
+    "paid": true,
+    "currency": "CNY",
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Students worldwide, 18+",
+    "duration": "~3 months (Jul - Sep)",
+    "applicationLink": "https://summer-ospp.ac.cn/",
+    "website": "https://summer-ospp.ac.cn/",
+    "deadline": "Student applications typically close early June each year",
+    "deadlineDate": "2027-06-04",
+    "cadence": "Annual (Apr applications, summer coding)",
+    "status": "upcoming",
+    "difficulty": "intermediate",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "stipend",
+      "students"
+    ],
+    "tags": [
+      "students",
+      "paid",
+      "summer",
+      "global"
+    ],
+    "technologies": [
+      "C",
+      "C++",
+      "Rust",
+      "Java",
+      "Go",
+      "Python"
+    ],
+    "events": [
+      {
+        "id": "ospp-2026-work",
+        "label": "2026 coding period",
+        "date": "2026-07-01",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "ospp-2026-end",
+        "label": "2026 coding period ends",
+        "date": "2026-09-30",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "ospp-2027",
+        "label": "2027 applications expected",
+        "date": "2027-04-30",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "gssoc",
+    "title": "GirlScript Summer of Code",
+    "organization": "GirlScript Foundation",
+    "description": "A large Indian open source program that onboards thousands of first time contributors through beginner friendly projects, leaderboards and mentor support over a multi week sprint.",
+    "stipend": "Unpaid (swag, certificates, leaderboard prizes)",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Remote (India focused, open globally)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all, designed for absolute beginners",
+    "duration": "8-12 weeks",
+    "applicationLink": "https://gssoc.girlscript.tech/",
+    "website": "https://gssoc.girlscript.tech/",
+    "deadline": "Annual edition - registrations usually open in the first half of the year",
+    "deadlineDate": "2027-04-30",
+    "cadence": "Annual",
+    "status": "upcoming",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "community",
+      "students",
+      "india"
+    ],
+    "tags": [
+      "beginner-friendly",
+      "india",
+      "leaderboard",
+      "unpaid"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python",
+      "React"
+    ],
+    "events": [
+      {
+        "id": "gssoc-2027",
+        "label": "2027 edition registrations expected",
+        "date": "2027-04-15",
+        "type": "application_open",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "hacktoberfest",
+    "title": "Hacktoberfest",
+    "organization": "DigitalOcean and partners",
+    "description": "The month long celebration of open source every October. Register, then get six quality pull requests accepted across participating GitHub and GitLab projects to level up your digital badge.",
+    "stipend": "Digital badges, swag and recognition",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all",
+    "duration": "October 1 - 31",
+    "applicationLink": "https://hacktoberfest.com/",
+    "website": "https://hacktoberfest.com/participation/",
+    "deadline": "Registration opens late September 2026; PRs count Oct 1 - 31, 2026",
+    "deadlineDate": "2026-10-31",
+    "cadence": "Annual (October)",
+    "status": "upcoming",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": true,
+    "categories": [
+      "event",
+      "community",
+      "global"
+    ],
+    "tags": [
+      "october",
+      "beginner-friendly",
+      "swag",
+      "event"
+    ],
+    "technologies": [
+      "Any language",
+      "Documentation",
+      "Design"
+    ],
+    "acceptanceNote": "Quality over quantity - low effort PRs are marked as spam and excluded.",
+    "events": [
+      {
+        "id": "htf-2026-reg",
+        "label": "Registration opens",
+        "date": "2026-09-26",
+        "type": "application_open",
+        "confirmed": false
+      },
+      {
+        "id": "htf-2026-start",
+        "label": "Contribution window opens",
+        "date": "2026-10-01",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "htf-2026-end",
+        "label": "Contribution window closes",
+        "date": "2026-10-31",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "htf-2027",
+        "label": "2027 edition expected",
+        "date": "2027-10-01",
+        "type": "program_start",
+        "confirmed": false
+      }
+    ]
+  },
+  {
+    "id": "24-pull-requests",
+    "title": "24 Pull Requests",
+    "organization": "24 Pull Requests",
+    "description": "A December tradition: send one thoughtful pull request per day from December 1 to 24 as a gift to the projects you rely on. A friendly, low pressure way to build a contribution habit.",
+    "stipend": "Unpaid (community event)",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Remote (worldwide)",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Open to all",
+    "duration": "December 1 - 24",
+    "applicationLink": "https://24pullrequests.com/",
+    "website": "https://24pullrequests.com/",
+    "deadline": "Runs December 1 - 24 annually, no application needed",
+    "deadlineDate": "2026-12-24",
+    "cadence": "Annual (December)",
+    "status": "upcoming",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "event",
+      "community",
+      "global"
+    ],
+    "tags": [
+      "december",
+      "beginner-friendly",
+      "habit",
+      "event"
+    ],
+    "technologies": [
+      "Any language",
+      "Documentation"
+    ],
+    "events": [
+      {
+        "id": "24pr-2026-start",
+        "label": "Event begins",
+        "date": "2026-12-01",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "24pr-2026-end",
+        "label": "Event ends",
+        "date": "2026-12-24",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "24pr-2027",
+        "label": "2027 edition expected",
+        "date": "2027-12-01",
+        "type": "program_start",
+        "confirmed": false
+      }
+    ]
+  }
+]
