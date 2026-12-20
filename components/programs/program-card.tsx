@@ -65,7 +65,7 @@ export function ProgramCard({ program, priority = false }: { program: Program; p
       </CardContent>
 
       <CardFooter className="flex-wrap gap-2 pt-1">
-        <DeadlinePill deadlineDate={program.deadlineDate} />
+        <DeadlinePill deadlineDate={program.deadlineDate} status={program.status} />
         <Badge variant="muted">{difficultyLabel[program.difficulty]}</Badge>
         {program.worldwide ? (
           <Badge variant="outline" className="gap-1">

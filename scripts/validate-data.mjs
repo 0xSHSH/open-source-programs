@@ -19,7 +19,7 @@ const roadmap = read('roadmap.json');
 const articles = read('articles.json');
 
 const DIFFICULTIES = ['beginner', 'intermediate', 'advanced'];
-const STATUSES = ['open', 'upcoming', 'rolling', 'closed'];
+const STATUSES = ['open', 'upcoming', 'rolling', 'active', 'closed'];
 const LOCATION_TYPES = ['remote', 'hybrid', 'onsite'];
 const RESOURCE_TYPES = ['course', 'docs', 'book', 'video', 'interactive', 'repo', 'article'];
 const ACCENTS = ['emerald', 'sky', 'violet', 'amber', 'rose', 'cyan', 'lime', 'orange'];
@@ -75,7 +75,15 @@ for (const program of programs) {
     fail(where + ': deadlineDate must be null or YYYY-MM-DD');
   if (program.stipendMin > program.stipendMax) fail(where + ': stipendMin exceeds stipendMax');
   if (program.paid && program.stipendMax === 0) fail(where + ': marked paid with no stipend');
-  if (!Array.isArray(program.events) || program.events.length === 0) fail(where + ': no timeline events');
+  if (!Array.isArray(program.events)) fail(where + ': invalid timeline');
+  if (program.scheduleUrl && !program.scheduleUrl.startsWith('https://')) fail(where + ': invalid source');
+  if (program.opensAt && !Number.isFinite(Date.parse(program.opensAt))) fail(where + ': invalid opening');
+  if (program.closesAt && (!Number.isFinite(Date.parse(program.closesAt)) ||
+      program.closesAt.slice(0, 10) !== program.deadlineDate)) fail(where + ': inconsistent cutoff');
+  if (program.deadlineDate && !program.events.some((e) =>
+      e.confirmed && e.date === program.deadlineDate &&
+      ['application_close', 'program_end'].includes(e.type))) fail(where + ': unverified deadline');
+  uniqueIds(program.events, where);
 
   for (const event of program.events ?? []) {
     const eventWhere = where + ' event "' + event.id + '"';

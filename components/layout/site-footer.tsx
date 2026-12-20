@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { FOOTER_LINKS, siteConfig } from '@/constants';
 import { formatDate } from '@/utils/date';
-import { TODAY_ISO } from '@/constants';
+import { DATA_REVIEWED } from '@/constants';
 
 export function SiteFooter() {
   return (
@@ -15,7 +15,7 @@ export function SiteFooter() {
             {siteConfig.name}
           </div>
           <p className="text-muted-foreground max-w-xs text-sm leading-relaxed">{siteConfig.description}</p>
-          <p className="text-muted-foreground mono-label">Data reviewed {formatDate(TODAY_ISO)}</p>
+          <p className="text-muted-foreground mono-label">Data reviewed {formatDate(DATA_REVIEWED)}</p>
         </div>
 
         {FOOTER_LINKS.map((group) => (

@@ -11,6 +11,8 @@ import { websiteJsonLd } from '@/lib/seo';
 import { AppProviders } from '@/providers/app-providers';
 import '@/styles/globals.css';
 
+export const revalidate = 300;
+
 const inter = Inter({
   subsets: ['latin'],
   display: 'swap',
@@ -35,7 +37,7 @@ export const metadata: Metadata = {
   creator: siteConfig.creator,
   keywords: [
     'open source programs',
-    'gsoc 2026',
+    'gsoc 2027',
     'outreachy',
     'lfx mentorship',
     'mlh fellowship',

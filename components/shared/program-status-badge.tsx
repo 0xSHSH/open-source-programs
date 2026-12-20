@@ -6,6 +6,7 @@ const VARIANTS: Record<ProgramStatus, 'success' | 'brand' | 'muted' | 'outline'>
   open: 'success',
   upcoming: 'brand',
   rolling: 'outline',
+  active: 'brand',
   closed: 'muted',
 };
 

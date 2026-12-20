@@ -114,7 +114,7 @@ export default async function ProgramPage({ params }: ProgramPageProps) {
         <header className="flex flex-col gap-5">
           <div className="flex flex-wrap items-center gap-2">
             <ProgramStatusBadge status={program.status} />
-            <DeadlinePill deadlineDate={program.deadlineDate} />
+            <DeadlinePill deadlineDate={program.deadlineDate} status={program.status} />
             {program.paid ? <Badge variant="brand">Paid</Badge> : <Badge variant="muted">Unpaid</Badge>}
             {program.beginnerFriendly ? <Badge variant="outline">Beginner friendly</Badge> : null}
             {program.worldwide ? (
@@ -217,6 +217,11 @@ export default async function ProgramPage({ params }: ProgramPageProps) {
               </CardHeader>
               <CardContent className="flex flex-col gap-4">
                 <p className="text-sm leading-relaxed">{program.deadline}</p>
+                {program.scheduleUrl && (
+                  <a href={program.scheduleUrl} className="text-brand text-sm underline">
+                    Official schedule
+                  </a>
+                )}
                 <div className="flex flex-col gap-2">
                   <span className="mono-label text-muted-foreground">Technologies</span>
                   <TagList tags={program.technologies} max={8} />

@@ -16,10 +16,10 @@
     "duration": "12-22 weeks (most projects 12 weeks)",
     "applicationLink": "https://summerofcode.withgoogle.com/",
     "website": "https://summerofcode.withgoogle.com/",
-    "deadline": "Contributor applications closed Mar 31, 2026 - 2027 round opens January",
-    "deadlineDate": "2027-03-31",
+    "deadline": "Contributor applications run March 15–30, 2027. Both open and close at 18:00 UTC.",
+    "deadlineDate": "2027-03-30",
     "cadence": "Annual (Jan - Nov)",
-    "status": "closed",
+    "status": "upcoming",
     "difficulty": "intermediate",
     "beginnerFriendly": true,
     "featured": true,
@@ -43,7 +43,6 @@
       "Java",
       "Kotlin"
     ],
-    "organizationsCount": 185,
     "acceptanceNote": "Highly competitive: strong pre-application contributions matter more than the proposal alone.",
     "events": [
       {
@@ -89,20 +88,86 @@
         "confirmed": true
       },
       {
-        "id": "gsoc-2027-orgs",
-        "label": "2027 organization applications expected",
+        "id": "google-summer-of-code-2027-01-18",
+        "label": "Organization applications open",
         "date": "2027-01-18",
-        "type": "application_open",
-        "confirmed": false
+        "type": "other",
+        "confirmed": true
       },
       {
-        "id": "gsoc-2027-contrib",
-        "label": "2027 contributor applications expected",
+        "id": "google-summer-of-code-2027-02-02",
+        "label": "Organization applications close",
+        "date": "2027-02-02",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-02-18",
+        "label": "Mentoring organizations published",
+        "date": "2027-02-18",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-03-15",
+        "label": "Contributor applications open (18:00 UTC)",
         "date": "2027-03-15",
         "type": "application_open",
-        "confirmed": false
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-03-30",
+        "label": "Contributor deadline (18:00 UTC)",
+        "date": "2027-03-30",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-04-29",
+        "label": "Accepted projects announced",
+        "date": "2027-04-29",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-05-24",
+        "label": "Coding begins",
+        "date": "2027-05-24",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-07-09",
+        "label": "Standard midterm evaluations due",
+        "date": "2027-07-09",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-08-23",
+        "label": "Standard final submissions due",
+        "date": "2027-08-23",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-11-01",
+        "label": "Extended final submissions due",
+        "date": "2027-11-01",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "google-summer-of-code-2027-11-08",
+        "label": "Extended mentor evaluations due",
+        "date": "2027-11-08",
+        "type": "program_end",
+        "confirmed": true
       }
-    ]
+    ],
+    "opensAt": "2027-03-15T18:00:00Z",
+    "closesAt": "2027-03-30T18:00:00Z",
+    "scheduleUrl": "https://developers.google.com/open-source/gsoc/timeline"
   },
   {
     "id": "outreachy",
@@ -121,10 +186,10 @@
     "duration": "3 months (Dec-Mar and May-Aug cohorts)",
     "applicationLink": "https://www.outreachy.org/apply/",
     "website": "https://www.outreachy.org/",
-    "deadline": "Initial applications for the Dec 2026 - Mar 2027 cohort close mid-August 2026",
-    "deadlineDate": "2026-08-17",
+    "deadline": "Initial applications closed August 31, 2026. The internship runs December 7, 2026 – March 8, 2027.",
+    "deadlineDate": "2026-08-31",
     "cadence": "Two cohorts annually",
-    "status": "open",
+    "status": "closed",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": true,
@@ -149,62 +214,63 @@
     "acceptanceNote": "Applications are reviewed as they arrive - apply in the first days of the window.",
     "events": [
       {
-        "id": "outreachy-dec26-open",
+        "id": "outreachy-2026-08-24",
         "label": "Initial applications open",
-        "date": "2026-08-03",
+        "date": "2026-08-24",
         "type": "application_open",
         "confirmed": true
       },
       {
-        "id": "outreachy-dec26-close",
-        "label": "Initial applications close",
-        "date": "2026-08-17",
+        "id": "outreachy-2026-08-31",
+        "label": "Initial applications close (16:00 UTC)",
+        "date": "2026-08-31",
         "type": "application_close",
         "confirmed": true
       },
       {
-        "id": "outreachy-dec26-contrib",
-        "label": "Contribution period opens",
-        "date": "2026-09-15",
-        "type": "other",
-        "confirmed": true
-      },
-      {
-        "id": "outreachy-dec26-final",
-        "label": "Final applications due",
-        "date": "2026-10-15",
-        "type": "application_close",
-        "confirmed": true
-      },
-      {
-        "id": "outreachy-dec26-interns",
-        "label": "Interns announced",
-        "date": "2026-10-27",
+        "id": "outreachy-2026-10-02",
+        "label": "Project list finalized",
+        "date": "2026-10-02",
         "type": "announcement",
         "confirmed": true
       },
       {
-        "id": "outreachy-dec26-start",
-        "label": "Internships begin",
+        "id": "outreachy-2026-10-12",
+        "label": "Initial results and contribution period begins",
+        "date": "2026-10-12",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-2026-11-09",
+        "label": "Final applications close (16:00 UTC)",
+        "date": "2026-11-09",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-2026-11-30",
+        "label": "Accepted interns announced",
+        "date": "2026-11-30",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "outreachy-2026-12-07",
+        "label": "Internship begins",
         "date": "2026-12-07",
         "type": "program_start",
         "confirmed": true
       },
       {
-        "id": "outreachy-dec26-end",
-        "label": "Internships end",
-        "date": "2027-03-05",
+        "id": "outreachy-2027-03-08",
+        "label": "Internship ends",
+        "date": "2027-03-08",
         "type": "program_end",
         "confirmed": true
-      },
-      {
-        "id": "outreachy-may27-open",
-        "label": "May 2027 cohort applications expected",
-        "date": "2027-02-02",
-        "type": "application_open",
-        "confirmed": false
       }
-    ]
+    ],
+    "scheduleUrl": "https://www.outreachy.org/docs/applicant/"
   },
   {
     "id": "mlh-fellowship",
@@ -219,14 +285,14 @@
     "location": "Remote (worldwide, some regional restrictions)",
     "locationType": "remote",
     "worldwide": true,
-    "eligibility": "18+, students and recent graduates, 20+ hours per week commitment",
+    "eligibility": "Over 18, proficient in a programming language, English communication and 20 hours per week. Country restrictions apply.",
     "duration": "12 weeks",
-    "applicationLink": "https://fellowship.mlh.com/apply",
+    "applicationLink": "https://fellowship.mlh.com/programs/software-engineering",
     "website": "https://fellowship.mlh.com/",
-    "deadline": "Fall 2026 batch applications close Aug 31, 2026",
-    "deadlineDate": "2026-08-31",
+    "deadline": "Spring 2027 software engineering applications are reviewed on a rolling basis until a few weeks before the January 25 start.",
+    "deadlineDate": null,
     "cadence": "Multiple batches per year",
-    "status": "open",
+    "status": "rolling",
     "difficulty": "intermediate",
     "beginnerFriendly": true,
     "featured": true,
@@ -251,34 +317,21 @@
     "acceptanceNote": "Two interview rounds: behavioural plus a technical walkthrough of your own code.",
     "events": [
       {
-        "id": "mlh-fall26-deadline",
-        "label": "Fall 2026 application deadline",
-        "date": "2026-08-31",
-        "type": "application_close",
-        "confirmed": true
-      },
-      {
-        "id": "mlh-fall26-start",
-        "label": "Fall 2026 batch begins",
-        "date": "2026-09-14",
+        "id": "mlh-fellowship-2027-01-25",
+        "label": "Spring software engineering batch begins",
+        "date": "2027-01-25",
         "type": "program_start",
         "confirmed": true
       },
       {
-        "id": "mlh-fall26-end",
-        "label": "Fall 2026 batch ends",
-        "date": "2026-12-04",
+        "id": "mlh-fellowship-2027-04-16",
+        "label": "Spring batch ends",
+        "date": "2027-04-16",
         "type": "program_end",
         "confirmed": true
-      },
-      {
-        "id": "mlh-winter27",
-        "label": "Winter 2027 batch expected",
-        "date": "2027-01-11",
-        "type": "program_start",
-        "confirmed": false
       }
-    ]
+    ],
+    "scheduleUrl": "https://fellowship.mlh.com/programs/software-engineering"
   },
   {
     "id": "lfx-mentorship",
@@ -297,10 +350,10 @@
     "duration": "12 weeks per term (3 terms per year)",
     "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
     "website": "https://docs.linuxfoundation.org/lfx/mentorship",
-    "deadline": "2026 Term 3 mentee applications close Aug 18, 2026 (18:00 UTC)",
-    "deadlineDate": "2026-08-18",
+    "deadline": "CNCF Term 1 plans to accept mentee applications February 3–16, 2027 (23:59 UTC cutoff). Other LFX projects may differ.",
+    "deadlineDate": "2027-02-16",
     "cadence": "3 terms per year (Mar-May, Jun-Aug, Sep-Nov)",
-    "status": "open",
+    "status": "upcoming",
     "difficulty": "intermediate",
     "beginnerFriendly": true,
     "featured": true,
@@ -375,13 +428,79 @@
         "confirmed": true
       },
       {
-        "id": "lfx-2027-t1",
-        "label": "2027 Term 1 applications expected",
-        "date": "2027-01-19",
+        "id": "lfx-mentorship-2027-01-06",
+        "label": "CNCF project proposals open",
+        "date": "2027-01-06",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-01-27",
+        "label": "CNCF project proposals due",
+        "date": "2027-01-27",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-01-28",
+        "label": "Mentee information sessions",
+        "date": "2027-01-28",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-02-03",
+        "label": "CNCF mentee applications open",
+        "date": "2027-02-03",
         "type": "application_open",
-        "confirmed": false
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-02-16",
+        "label": "CNCF mentee applications close (23:59 UTC)",
+        "date": "2027-02-16",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-03-03",
+        "label": "Selection notifications begin",
+        "date": "2027-03-03",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-03-08",
+        "label": "CNCF term starts",
+        "date": "2027-03-08",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-04-20",
+        "label": "Midterm evaluations",
+        "date": "2027-04-20",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-05-25",
+        "label": "Final evaluations",
+        "date": "2027-05-25",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "lfx-mentorship-2027-05-28",
+        "label": "CNCF term ends",
+        "date": "2027-05-28",
+        "type": "program_end",
+        "confirmed": true
       }
-    ]
+    ],
+    "opensAt": "2027-02-03T00:00:00Z",
+    "closesAt": "2027-02-16T23:59:00Z",
+    "scheduleUrl": "https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship/2027/01-Mar-May"
   },
   {
     "id": "lf-decentralized-trust-mentorship",
@@ -400,10 +519,10 @@
     "duration": "12 weeks per term",
     "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
     "website": "https://www.lfdecentralizedtrust.org/",
-    "deadline": "Follows LFX term windows - Term 3 applications close Aug 18, 2026",
-    "deadlineDate": "2026-08-18",
+    "deadline": "The 2026 fall window has passed. Check the individual LFX project listing for the next intake.",
+    "deadlineDate": null,
     "cadence": "Multiple terms yearly",
-    "status": "open",
+    "status": "closed",
     "difficulty": "advanced",
     "beginnerFriendly": false,
     "featured": false,
@@ -458,11 +577,11 @@
     "eligibility": "University students 18+ interested in Linux, mainframe, COBOL, Zowe and open source development",
     "duration": "12 weeks (Spring, Summer, Fall cycles)",
     "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
-    "website": "https://www.openmainframeproject.org/projects/mentorship-program",
-    "deadline": "Fall cycle applications close with LFX Term 3 on Aug 18, 2026",
-    "deadlineDate": "2026-08-18",
+    "website": "https://openmainframeproject.org/mentorship/open-mainframe-summer-mentorship-program-2026/",
+    "deadline": "The 2026 fall window has passed. Check the individual LFX project listing for the next intake.",
+    "deadlineDate": null,
     "cadence": "Spring, Summer and Fall cycles",
-    "status": "open",
+    "status": "closed",
     "difficulty": "intermediate",
     "beginnerFriendly": true,
     "featured": false,
@@ -519,8 +638,8 @@
     "duration": "~12 weeks (Jun - Aug)",
     "applicationLink": "https://www.summerofbitcoin.org/apply",
     "website": "https://www.summerofbitcoin.org/",
-    "deadline": "2027 applications expected to open December 2026 (2026 round closed Feb 15)",
-    "deadlineDate": "2027-02-15",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Annual (Feb applications, summer internship)",
     "status": "upcoming",
     "difficulty": "advanced",
@@ -566,20 +685,6 @@
         "date": "2026-04-20",
         "type": "application_close",
         "confirmed": true
-      },
-      {
-        "id": "sob-2027-open",
-        "label": "2027 applications expected to open",
-        "date": "2026-12-15",
-        "type": "application_open",
-        "confirmed": false
-      },
-      {
-        "id": "sob-2027-close",
-        "label": "2027 application deadline expected",
-        "date": "2027-02-15",
-        "type": "application_close",
-        "confirmed": false
       }
     ]
   },
@@ -588,11 +693,11 @@
     "title": "Season of KDE",
     "organization": "KDE",
     "description": "KDE's own mentoring program for contributors who want to work on a KDE project outside of GSoC. Projects include Plasma, Krita, Kdenlive and KDE applications, with a lighter time commitment than GSoC.",
-    "stipend": "Stipend provided",
-    "stipendMin": 500,
-    "stipendMax": 1500,
-    "paid": true,
-    "currency": "USD",
+    "stipend": "Certificate and merchandise",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
     "location": "Remote (worldwide)",
     "locationType": "remote",
     "worldwide": true,
@@ -600,16 +705,16 @@
     "duration": "~8 weeks (Jan - Mar)",
     "applicationLink": "https://season.kde.org/",
     "website": "https://community.kde.org/SoK",
-    "deadline": "2027 applications expected around Jan 14, 2027",
+    "deadline": "Contributor applications close January 14, 2027. Work runs January 23 – March 20.",
     "deadlineDate": "2027-01-14",
     "cadence": "Annual (Jan - Mar)",
-    "status": "upcoming",
+    "status": "open",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": false,
     "categories": [
       "mentorship",
-      "stipend",
+      "community",
       "students"
     ],
     "tags": [
@@ -648,13 +753,56 @@
         "confirmed": true
       },
       {
-        "id": "sok-2027-close",
-        "label": "2027 applications expected",
+        "id": "season-of-kde-2026-12-15",
+        "label": "Season of KDE opens",
+        "date": "2026-12-15",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-01-14",
+        "label": "Contributor applications close",
         "date": "2027-01-14",
         "type": "application_close",
-        "confirmed": false
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-01-21",
+        "label": "Projects announced",
+        "date": "2027-01-21",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-01-23",
+        "label": "Work begins",
+        "date": "2027-01-23",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-03-20",
+        "label": "Work ends",
+        "date": "2027-03-20",
+        "type": "program_end",
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-03-27",
+        "label": "Results announced",
+        "date": "2027-03-27",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "season-of-kde-2027-05-20",
+        "label": "Certificates issued",
+        "date": "2027-05-20",
+        "type": "other",
+        "confirmed": true
       }
-    ]
+    ],
+    "scheduleUrl": "https://season.kde.org/"
   },
   {
     "id": "igalia-coding-experience",
@@ -673,10 +821,10 @@
     "duration": "450 hours part-time (typically 6-12 months)",
     "applicationLink": "https://www.igalia.com/coding-experience/",
     "website": "https://www.igalia.com/coding-experience/",
-    "deadline": "Rolling / periodic openings - check the site for the current round",
+    "deadline": "Igalia has closed the 2026 selection process. No next deadline verified.",
     "deadlineDate": null,
     "cadence": "Rolling with periodic rounds",
-    "status": "rolling",
+    "status": "closed",
     "difficulty": "advanced",
     "beginnerFriendly": false,
     "featured": true,
@@ -700,15 +848,7 @@
       "Mesa",
       "Rust"
     ],
-    "events": [
-      {
-        "id": "igalia-rolling",
-        "label": "Rolling applications - periodic rounds",
-        "date": "2026-09-01",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "code-for-govtech",
@@ -727,8 +867,8 @@
     "duration": "3 months (typically summer cycle)",
     "applicationLink": "https://www.codeforgovtech.in/",
     "website": "https://www.codeforgovtech.in/",
-    "deadline": "Annual cycle - 2027 dates announced early in the year",
-    "deadlineDate": "2027-03-31",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Annual, dates vary by year",
     "status": "upcoming",
     "difficulty": "intermediate",
@@ -753,15 +893,7 @@
       "PostgreSQL",
       "Android"
     ],
-    "events": [
-      {
-        "id": "c4gt-2027",
-        "label": "2027 cycle applications expected",
-        "date": "2027-04-01",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "djangonaut-space",
@@ -778,12 +910,12 @@
     "worldwide": true,
     "eligibility": "Django users who want to become contributors",
     "duration": "8 weeks",
-    "applicationLink": "https://djangonaut.space/",
+    "applicationLink": "https://djangonaut.space/sessions/",
     "website": "https://djangonaut.space/",
-    "deadline": "Multiple sessions per year - applications announced on the site and Django forum",
-    "deadlineDate": null,
-    "cadence": "Multiple 8-week sessions yearly",
-    "status": "rolling",
+    "deadline": "Session 8 applications run February 1–23, 2027. Mentoring starts March 22.",
+    "deadlineDate": "2027-02-23",
+    "cadence": "By session",
+    "status": "upcoming",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": false,
@@ -806,13 +938,50 @@
     ],
     "events": [
       {
-        "id": "djangonaut-session",
-        "label": "Next session applications expected",
-        "date": "2026-11-01",
+        "id": "djangonaut-space-2026-08-14",
+        "label": "Session 7 applications open",
+        "date": "2026-08-14",
         "type": "application_open",
-        "confirmed": false
+        "confirmed": true
+      },
+      {
+        "id": "djangonaut-space-2026-09-06",
+        "label": "Session 7 applications close",
+        "date": "2026-09-06",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "djangonaut-space-2026-10-12",
+        "label": "Session 7 begins",
+        "date": "2026-10-12",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "djangonaut-space-2027-02-01",
+        "label": "Session 8 applications open",
+        "date": "2027-02-01",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "djangonaut-space-2027-02-23",
+        "label": "Session 8 applications close",
+        "date": "2027-02-23",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "djangonaut-space-2027-03-22",
+        "label": "Session 8 begins",
+        "date": "2027-03-22",
+        "type": "program_start",
+        "confirmed": true
       }
-    ]
+    ],
+    "opensAt": "2027-02-01T00:00:00Z",
+    "scheduleUrl": "https://djangonaut.space/sessions/"
   },
   {
     "id": "european-summer-of-code",
@@ -831,8 +1000,8 @@
     "duration": "Batch based (10-14 weeks)",
     "applicationLink": "https://europeansummerofcode.eu/",
     "website": "https://europeansummerofcode.eu/",
-    "deadline": "Batch 1 and Batch 2 windows run Feb - Apr each year",
-    "deadlineDate": "2027-03-18",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Two batches per year",
     "status": "upcoming",
     "difficulty": "intermediate",
@@ -877,13 +1046,6 @@
         "date": "2026-04-15",
         "type": "program_start",
         "confirmed": true
-      },
-      {
-        "id": "esoc-2027",
-        "label": "2027 batches expected",
-        "date": "2027-02-17",
-        "type": "application_open",
-        "confirmed": false
       }
     ]
   },
@@ -929,15 +1091,7 @@
       "Kotlin",
       "Docker"
     ],
-    "events": [
-      {
-        "id": "fossasia-rolling",
-        "label": "Rolling applications open",
-        "date": "2026-08-04",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "fossee-summer-fellowship",
@@ -956,8 +1110,8 @@
     "duration": "2-3 months (summer)",
     "applicationLink": "https://fossee.in/fellowship",
     "website": "https://fossee.in/",
-    "deadline": "Annual summer fellowship - screening tasks published in Feb/Mar",
-    "deadlineDate": "2027-03-15",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Annual (summer)",
     "status": "upcoming",
     "difficulty": "beginner",
@@ -981,37 +1135,29 @@
       "eSim",
       "Arduino"
     ],
-    "events": [
-      {
-        "id": "fossee-2027",
-        "label": "2027 screening tasks expected",
-        "date": "2027-02-15",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "fsf-internship",
     "title": "Free Software Foundation Internship",
     "organization": "Free Software Foundation",
-    "description": "Remote internships with the FSF working on free software campaigns, licensing, sysadmin and web development. Interns are mentored by FSF staff and work on genuinely public interest software.",
-    "stipend": "Volunteer / small stipend for some roles",
+    "description": "Join the campaigns, licensing or technical team at the Free Software Foundation for a twelve-week internship.",
+    "stipend": "Unpaid",
     "stipendMin": 0,
-    "stipendMax": 1500,
+    "stipendMax": 0,
     "paid": false,
-    "currency": "USD",
-    "location": "Remote or Boston, MA",
+    "currency": null,
+    "location": "Boston, MA or remote by arrangement",
     "locationType": "hybrid",
-    "worldwide": true,
-    "eligibility": "Students and members of the public who support free software",
-    "duration": "Flexible (semester based)",
+    "worldwide": false,
+    "eligibility": "Boston area preferred. Technical applicants must be within five time zones of Boston. Check US work authorization and remote participation rules.",
+    "duration": "12 weeks",
     "applicationLink": "https://www.fsf.org/volunteer/internships",
     "website": "https://www.fsf.org/",
-    "deadline": "Rolling applications with semester intakes",
-    "deadlineDate": null,
-    "cadence": "Rolling",
-    "status": "rolling",
+    "deadline": "Apply by January 19, 2027 for the spring internship. Start and end dates are flexible.",
+    "deadlineDate": "2027-01-19",
+    "cadence": "Spring, summer and fall",
+    "status": "open",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": false,
@@ -1023,8 +1169,7 @@
     "tags": [
       "free-software",
       "licensing",
-      "advocacy",
-      "rolling"
+      "advocacy"
     ],
     "technologies": [
       "Python",
@@ -1034,13 +1179,35 @@
     ],
     "events": [
       {
-        "id": "fsf-rolling",
-        "label": "Rolling applications open",
-        "date": "2026-08-04",
-        "type": "application_open",
-        "confirmed": false
+        "id": "fsf-internship-2026-12-14",
+        "label": "Spring internship call published",
+        "date": "2026-12-14",
+        "type": "announcement",
+        "confirmed": true
+      },
+      {
+        "id": "fsf-internship-2027-01-19",
+        "label": "Spring applications close",
+        "date": "2027-01-19",
+        "type": "application_close",
+        "confirmed": true
+      },
+      {
+        "id": "fsf-internship-2027-02-08",
+        "label": "First week of spring internships",
+        "date": "2027-02-08",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "fsf-internship-2027-04-30",
+        "label": "Scheduled end of term",
+        "date": "2027-04-30",
+        "type": "program_end",
+        "confirmed": true
       }
-    ]
+    ],
+    "scheduleUrl": "https://www.fsf.org/blogs/community/2026-intern-at-the-fsf"
   },
   {
     "id": "kubernetes-release-shadow",
@@ -1084,15 +1251,7 @@
       "Prow",
       "Markdown"
     ],
-    "events": [
-      {
-        "id": "k8s-shadow-next",
-        "label": "Next release cycle applications expected",
-        "date": "2026-09-01",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "linux-kernel-mentorship",
@@ -1111,10 +1270,10 @@
     "duration": "12 weeks per term (aligns with LFX terms)",
     "applicationLink": "https://mentorship.lfx.linuxfoundation.org/",
     "website": "https://wiki.linuxfoundation.org/lkmp",
-    "deadline": "Aligns with LFX terms - Fall term applications close Aug 18, 2026",
-    "deadlineDate": "2026-08-18",
+    "deadline": "The 2026 fall window has passed. Check the individual LFX project listing for the next intake.",
+    "deadlineDate": null,
     "cadence": "3 terms per year",
-    "status": "open",
+    "status": "closed",
     "difficulty": "advanced",
     "beginnerFriendly": false,
     "featured": true,
@@ -1194,15 +1353,7 @@
       "React",
       "Node.js"
     ],
-    "events": [
-      {
-        "id": "nsoc-next",
-        "label": "Next cohort applications expected",
-        "date": "2027-01-15",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "open-source-research-experience",
@@ -1221,8 +1372,8 @@
     "duration": "~10-12 weeks (summer)",
     "applicationLink": "https://ucsc-ospo.github.io/osre/",
     "website": "https://ucsc-ospo.github.io/",
-    "deadline": "Project proposals published in winter for the following summer",
-    "deadlineDate": "2027-02-28",
+    "deadline": "UCSC plans to publish project ideas from mid-January 2027. The application schedule is pending.",
+    "deadlineDate": null,
     "cadence": "Annual (summer)",
     "status": "upcoming",
     "difficulty": "advanced",
@@ -1246,22 +1397,8 @@
       "Linux",
       "Kubernetes"
     ],
-    "events": [
-      {
-        "id": "osre-2027",
-        "label": "2027 project list expected",
-        "date": "2026-12-01",
-        "type": "other",
-        "confirmed": false
-      },
-      {
-        "id": "osre-2027-apply",
-        "label": "2027 applications expected",
-        "date": "2027-02-28",
-        "type": "application_close",
-        "confirmed": false
-      }
-    ]
+    "events": [],
+    "scheduleUrl": "https://ucsc-ospo.github.io/osre27/"
   },
   {
     "id": "sktime-mentoring",
@@ -1305,15 +1442,7 @@
       "NumPy",
       "pytest"
     ],
-    "events": [
-      {
-        "id": "sktime-next",
-        "label": "Next mentoring round expected",
-        "date": "2026-10-01",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "ospp",
@@ -1332,8 +1461,8 @@
     "duration": "~3 months (Jul - Sep)",
     "applicationLink": "https://summer-ospp.ac.cn/",
     "website": "https://summer-ospp.ac.cn/",
-    "deadline": "Student applications typically close early June each year",
-    "deadlineDate": "2027-06-04",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Annual (Apr applications, summer coding)",
     "status": "upcoming",
     "difficulty": "intermediate",
@@ -1372,13 +1501,6 @@
         "date": "2026-09-30",
         "type": "program_end",
         "confirmed": true
-      },
-      {
-        "id": "ospp-2027",
-        "label": "2027 applications expected",
-        "date": "2027-04-30",
-        "type": "application_open",
-        "confirmed": false
       }
     ]
   },
@@ -1399,8 +1521,8 @@
     "duration": "8-12 weeks",
     "applicationLink": "https://gssoc.girlscript.tech/",
     "website": "https://gssoc.girlscript.tech/",
-    "deadline": "Annual edition - registrations usually open in the first half of the year",
-    "deadlineDate": "2027-04-30",
+    "deadline": "No verified 2027 application deadline yet. Check the organizer’s site before planning your submission.",
+    "deadlineDate": null,
     "cadence": "Annual",
     "status": "upcoming",
     "difficulty": "beginner",
@@ -1424,21 +1546,13 @@
       "Python",
       "React"
     ],
-    "events": [
-      {
-        "id": "gssoc-2027",
-        "label": "2027 edition registrations expected",
-        "date": "2027-04-15",
-        "type": "application_open",
-        "confirmed": false
-      }
-    ]
+    "events": []
   },
   {
     "id": "hacktoberfest",
     "title": "Hacktoberfest",
     "organization": "DigitalOcean and partners",
-    "description": "The month long celebration of open source every October. Register, then get six quality pull requests accepted across participating GitHub and GitLab projects to level up your digital badge.",
+    "description": "An October celebration of open source with online contributions and local events. Check the official participation rules for each edition.",
     "stipend": "Digital badges, swag and recognition",
     "stipendMin": 0,
     "stipendMax": 0,
@@ -1450,11 +1564,11 @@
     "eligibility": "Open to all",
     "duration": "October 1 - 31",
     "applicationLink": "https://hacktoberfest.com/",
-    "website": "https://hacktoberfest.com/participation/",
-    "deadline": "Registration opens late September 2026; PRs count Oct 1 - 31, 2026",
+    "website": "https://hacktoberfest.com/",
+    "deadline": "The October 2026 edition has ended.",
     "deadlineDate": "2026-10-31",
     "cadence": "Annual (October)",
-    "status": "upcoming",
+    "status": "closed",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": true,
@@ -1477,13 +1591,6 @@
     "acceptanceNote": "Quality over quantity - low effort PRs are marked as spam and excluded.",
     "events": [
       {
-        "id": "htf-2026-reg",
-        "label": "Registration opens",
-        "date": "2026-09-26",
-        "type": "application_open",
-        "confirmed": false
-      },
-      {
         "id": "htf-2026-start",
         "label": "Contribution window opens",
         "date": "2026-10-01",
@@ -1496,13 +1603,6 @@
         "date": "2026-10-31",
         "type": "program_end",
         "confirmed": true
-      },
-      {
-        "id": "htf-2027",
-        "label": "2027 edition expected",
-        "date": "2027-10-01",
-        "type": "program_start",
-        "confirmed": false
       }
     ]
   },
@@ -1523,10 +1623,10 @@
     "duration": "December 1 - 24",
     "applicationLink": "https://24pullrequests.com/",
     "website": "https://24pullrequests.com/",
-    "deadline": "Runs December 1 - 24 annually, no application needed",
+    "deadline": "Contribute December 1–24, 2026. No application required.",
     "deadlineDate": "2026-12-24",
     "cadence": "Annual (December)",
-    "status": "upcoming",
+    "status": "open",
     "difficulty": "beginner",
     "beginnerFriendly": true,
     "featured": false,
@@ -1559,14 +1659,218 @@
         "date": "2026-12-24",
         "type": "program_end",
         "confirmed": true
-      },
-      {
-        "id": "24pr-2027",
-        "label": "2027 edition expected",
-        "date": "2027-12-01",
-        "type": "program_start",
-        "confirmed": false
       }
     ]
+  },
+  {
+    "id": "kwoc",
+    "title": "Kharagpur Winter of Code",
+    "organization": "Kharagpur Open Source Society",
+    "description": "Students choose a project, work with mentors on pull requests and submit a final report about their contributions.",
+    "stipend": "Community program",
+    "stipendMin": 0,
+    "stipendMax": 0,
+    "paid": false,
+    "currency": null,
+    "location": "Online",
+    "locationType": "remote",
+    "worldwide": true,
+    "eligibility": "Students interested in open source, including first-time contributors",
+    "duration": "December 2026 – January 2027",
+    "applicationLink": "https://kwoc.kossiitkgp.org/",
+    "website": "https://kwoc.kossiitkgp.org/",
+    "cadence": "Annual winter program",
+    "difficulty": "beginner",
+    "beginnerFriendly": true,
+    "featured": false,
+    "categories": [
+      "mentorship",
+      "students",
+      "india"
+    ],
+    "tags": [
+      "kwoc",
+      "mentorship",
+      "students",
+      "india"
+    ],
+    "technologies": [
+      "Git",
+      "GitHub",
+      "Documentation"
+    ],
+    "events": [
+      {
+        "id": "kwoc-2026-12-01",
+        "label": "Mentor registration begins",
+        "date": "2026-12-01",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2026-12-05",
+        "label": "Student registration begins",
+        "date": "2026-12-05",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2026-12-10",
+        "label": "Coding begins",
+        "date": "2026-12-10",
+        "type": "program_start",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2026-12-31",
+        "label": "Midterm evaluations",
+        "date": "2026-12-31",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2027-01-15",
+        "label": "End evaluations",
+        "date": "2027-01-15",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2027-01-20",
+        "label": "Reports due",
+        "date": "2027-01-20",
+        "type": "other",
+        "confirmed": true
+      },
+      {
+        "id": "kwoc-2027-01-31",
+        "label": "Results announced",
+        "date": "2027-01-31",
+        "type": "program_end",
+        "confirmed": true
+      }
+    ],
+    "status": "active",
+    "deadline": "Coding is underway. Student registration began December 5. Check the organizer for late entry. Reports are due January 20, 2027.",
+    "deadlineDate": null,
+    "scheduleUrl": "https://kwoc.kossiitkgp.org/"
+  },
+  {
+    "id": "nlnet-restack",
+    "title": "NLnet Restack",
+    "organization": "NLnet Foundation",
+    "description": "Build open infrastructure for collaborative computing, from open hardware and middleware to local-first applications.",
+    "stipend": "€5,000–€50,000 project grant",
+    "stipendMin": 5000,
+    "stipendMax": 50000,
+    "paid": true,
+    "currency": "EUR",
+    "location": "Remote, geographical restrictions apply",
+    "locationType": "remote",
+    "worldwide": false,
+    "eligibility": "Open licences and a strong European dimension required. Check the fund’s geographic eligibility rules.",
+    "duration": "Project-specific milestones",
+    "applicationLink": "https://nlnet.nl/propose/",
+    "website": "https://nlnet.nl/restack/",
+    "cadence": "Funding calls",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": false,
+    "categories": [
+      "grant",
+      "europe",
+      "systems"
+    ],
+    "tags": [
+      "nlnet-restack",
+      "grant",
+      "europe",
+      "systems"
+    ],
+    "technologies": [
+      "Open hardware",
+      "Middleware",
+      "Local-first software"
+    ],
+    "events": [
+      {
+        "id": "nlnet-restack-2026-11-03",
+        "label": "Second call opens",
+        "date": "2026-11-03",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "nlnet-restack-2027-01-03",
+        "label": "Proposal deadline (12:00 CET)",
+        "date": "2027-01-03",
+        "type": "application_close",
+        "confirmed": true
+      }
+    ],
+    "status": "open",
+    "deadline": "Second call closes January 3, 2027 at 12:00 CET (11:00 UTC). Select Restack on the proposal form.",
+    "deadlineDate": "2027-01-03",
+    "closesAt": "2027-01-03T11:00:00Z",
+    "scheduleUrl": "https://nlnet.nl/restack/"
+  },
+  {
+    "id": "nlnet-codesupply",
+    "title": "NLnet CodeSupply",
+    "organization": "NLnet Foundation",
+    "description": "Improve the open data and tools that help maintainers understand software dependencies and manage the software supply chain.",
+    "stipend": "€5,000–€50,000 project grant",
+    "stipendMin": 5000,
+    "stipendMax": 50000,
+    "paid": true,
+    "currency": "EUR",
+    "location": "Remote, geographical restrictions apply",
+    "locationType": "remote",
+    "worldwide": false,
+    "eligibility": "Open licences and a strong European dimension required. Check the fund’s geographic eligibility rules.",
+    "duration": "Project-specific milestones",
+    "applicationLink": "https://nlnet.nl/propose/",
+    "website": "https://nlnet.nl/codesupply/",
+    "cadence": "Funding calls",
+    "difficulty": "advanced",
+    "beginnerFriendly": false,
+    "featured": false,
+    "categories": [
+      "grant",
+      "europe",
+      "systems"
+    ],
+    "tags": [
+      "nlnet-codesupply",
+      "grant",
+      "europe",
+      "systems"
+    ],
+    "technologies": [
+      "Package metadata",
+      "Open data",
+      "Dependency management"
+    ],
+    "events": [
+      {
+        "id": "nlnet-codesupply-2026-11-03",
+        "label": "Second call opens",
+        "date": "2026-11-03",
+        "type": "application_open",
+        "confirmed": true
+      },
+      {
+        "id": "nlnet-codesupply-2027-01-03",
+        "label": "Proposal deadline (12:00 CET)",
+        "date": "2027-01-03",
+        "type": "application_close",
+        "confirmed": true
+      }
+    ],
+    "status": "open",
+    "deadline": "Second call closes January 3, 2027 at 12:00 CET (11:00 UTC). Select CodeSupply on the proposal form.",
+    "deadlineDate": "2027-01-03",
+    "closesAt": "2027-01-03T11:00:00Z",
+    "scheduleUrl": "https://nlnet.nl/codesupply/"
   }
 ]

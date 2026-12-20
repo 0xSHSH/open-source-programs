@@ -22,7 +22,7 @@ export function buildMetadata({
     description,
     keywords: [
       'open source programs',
-      'gsoc 2026',
+      'gsoc 2027',
       'outreachy',
       'lfx mentorship',
       'open source internships',

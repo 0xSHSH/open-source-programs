@@ -5,9 +5,24 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Build Status](https://github.com/0xSHSH/open-source-programs/actions/workflows/ci.yml/badge.svg)](https://github.com/0xSHSH/open-source-programs/actions)
 
-A **production‑grade** Next.js 16 application for discovering open‑source mentorships, internships, and fellowships. It aggregates **24 programs**, an **interactive multi‑year timeline**, **85 curated resources**, and a **six‑stage contributor roadmap**.
+A **production‑grade** Next.js 16 application for discovering open‑source mentorships, internships, and fellowships. It aggregates **27 programs**, an **interactive multi‑year timeline**, **85 curated resources**, and a **six‑stage contributor roadmap**.
 
 ---
+
+## December 2026 update
+
+[Kharagpur Winter of Code](https://kwoc.kossiitkgp.org/) is underway. Midterm evaluations are on December 31 and reports are due January 20.
+
+| Program | 2027 application deadline |
+|---|---|
+| [NLnet Restack](https://nlnet.nl/restack/) and [CodeSupply](https://nlnet.nl/codesupply/) | January 3, 12:00 CET |
+| [Season of KDE](https://season.kde.org/) | January 14 |
+| [FSF spring internship](https://www.fsf.org/blogs/community/2026-intern-at-the-fsf) | January 19 |
+| [CNCF LFX Term 1](https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship/2027/01-Mar-May) | February 16, 23:59 UTC (planned) |
+| [Djangonaut Space Session 8](https://djangonaut.space/sessions/) | February 23 |
+| [Google Summer of Code](https://developers.google.com/open-source/gsoc/timeline) | March 30, 18:00 UTC for contributors |
+
+The directory uses UTC for countdowns. Where the organizer gives only a date, the listing stays open through that UTC day. Check the source for local cutoffs and changes. A missing date means no exact deadline has been verified.
 
 ## Quick Start
 
@@ -55,7 +70,7 @@ npm run dev   # Open http://localhost:3000
 ## Core Features
 
 - **Programs** – Full‑text search, filters (status, difficulty, remote, paid), pagination, static detail pages with JSON‑LD metadata.
-- **Timeline** – 69 dated events (2026‑2027) with year switcher, program filtering, and expected‑date labeling.
+- **Timeline** – 93 dated events (2026‑2027) with year switcher, program filtering, and expected‑date labeling.
 - **Resources** – 85 curated learning resources across 23 topics, each with difficulty, duration, rating, author, and maintenance year.
 - **Roadmap** – Six stages (Beginner → Maintainer) with a 53‑step checklist persisted in `localStorage`.
 - **Global Search** – Unified Fuse.js index across programs, resources, roadmap, articles, and organizations; accessible via `/search` and the command palette.

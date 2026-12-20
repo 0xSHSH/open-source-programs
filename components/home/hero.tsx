@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { SearchTrigger } from '@/components/layout/search-trigger';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { TODAY_ISO } from '@/constants';
+import { DATA_REVIEWED } from '@/constants';
 import type { ProgramStats } from '@/lib/programs';
 import { formatDate } from '@/utils/date';
 
@@ -16,17 +16,17 @@ export function Hero({ stats }: { stats: ProgramStats }) {
         <div className="flex flex-wrap items-center gap-2">
           <Badge variant="brand" className="gap-1.5">
             <Sparkles className="size-3" />
-            {stats.openNow} programs accepting applications today
+            {stats.openNow} programs open now
           </Badge>
           <Badge variant="outline" className="gap-1.5">
             <CalendarClock className="size-3" />
-            Reviewed {formatDate(TODAY_ISO)}
+            Reviewed {formatDate(DATA_REVIEWED)}
           </Badge>
         </div>
 
         <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
           Open source programs and internships for{' '}
-          <span className="text-brand">2026 and beyond</span>
+          <span className="text-brand">2026–2027</span>
         </h1>
 
         <p className="text-muted-foreground max-w-2xl text-base leading-relaxed sm:text-lg">

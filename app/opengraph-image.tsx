@@ -46,7 +46,7 @@ export default function OpenGraphImage() {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
           <div style={{ fontSize: 66, fontWeight: 700, lineHeight: 1.1, letterSpacing: '-0.02em' }}>
-            Open source programs and internships for 2026
+            Open source programs and internships for 2026–2027
           </div>
           <div style={{ display: 'flex', fontSize: 30, color: '#a1a1aa' }}>
             {stats.total + ' programs \u00b7 ' + stats.paid + ' paid \u00b7 ' + stats.organizations + ' organizations'}

@@ -13,6 +13,7 @@ const TYPE_LABELS: Record<ProgramEvent['type'], string> = {
 };
 
 export function ProgramTimeline({ events }: { events: ProgramEvent[] }) {
+  if (!events.length) return <p>Check the organizer’s site for the next schedule.</p>;
   const sorted = sortEvents(events);
 
   return (

@@ -14,7 +14,7 @@ import type { Difficulty, ProgramStatus, SortKey } from '@/types';
 export const metadata = buildMetadata({
   title: 'All open source programs',
   description:
-    'Search and filter 24 open source mentorships, internships and fellowships by stipend, difficulty, technology, status and deadline.',
+    'Search and filter open source mentorships, internships, grants and fellowships by stipend, difficulty, technology, status and deadline.',
   path: '/programs',
   keywords: ['paid open source programs', 'open source mentorship list'],
 });

@@ -11,37 +11,40 @@ import type {
 import { daysUntil, sortEvents } from '@/utils/date';
 import { difficultyOrder } from '@/utils/format';
 
+import { withCurrentStatus } from '@/utils/program-status';
+
 const programs = programsData as Program[];
 
 export function getAllPrograms(): Program[] {
-  return programs;
+  const now = new Date();
+  return programs.map((program) => withCurrentStatus(program, now));
 }
 
 export function getProgramById(id: string): Program | undefined {
-  return programs.find((program) => program.id === id);
+  return getAllPrograms().find((program) => program.id === id);
 }
 
 export function getFeaturedPrograms(limit = 4): Program[] {
-  return programs
+  return getAllPrograms()
     .filter((program) => program.featured)
     .sort((a, b) => b.stipendMax - a.stipendMax)
     .slice(0, limit);
 }
 
 export function getOpenPrograms(): Program[] {
-  return programs.filter((program) => program.status === 'open');
+  return getAllPrograms().filter((program) => program.status === 'open');
 }
 
 /** Programs with a real, future deadline, soonest first. */
 export function getUpcomingDeadlines(limit = 5): Program[] {
-  return programs
-    .filter((program) => program.deadlineDate && daysUntil(program.deadlineDate) >= 0)
+  return getAllPrograms()
+    .filter((program) => program.status !== 'closed' && program.deadlineDate && daysUntil(program.deadlineDate) >= 0)
     .sort((a, b) => (a.deadlineDate ?? '').localeCompare(b.deadlineDate ?? ''))
     .slice(0, limit);
 }
 
 export function getRelatedPrograms(program: Program, limit = 3): Program[] {
-  return programs
+  return getAllPrograms()
     .filter((candidate) => candidate.id !== program.id)
     .map((candidate) => {
       const sharedCategories = candidate.categories.filter((category) =>
@@ -72,6 +75,7 @@ export interface ProgramStats {
 }
 
 export function getProgramStats(): ProgramStats {
+  const programs = getAllPrograms();
   const organizations = new Set(programs.map((program) => program.organization));
   const technologies = new Set(programs.flatMap((program) => program.technologies));
   return {
@@ -202,8 +206,8 @@ function sortPrograms(items: Program[], sort: SortKey): Program[] {
   switch (sort) {
     case 'deadline':
       return sorted.sort((a, b) => {
-        const aDays = a.deadlineDate ? daysUntil(a.deadlineDate) : Number.POSITIVE_INFINITY;
-        const bDays = b.deadlineDate ? daysUntil(b.deadlineDate) : Number.POSITIVE_INFINITY;
+        const aDays = a.status !== 'closed' && a.deadlineDate ? daysUntil(a.deadlineDate) : Number.POSITIVE_INFINITY;
+        const bDays = b.status !== 'closed' && b.deadlineDate ? daysUntil(b.deadlineDate) : Number.POSITIVE_INFINITY;
         const aScore = aDays < 0 ? Number.POSITIVE_INFINITY - 1 : aDays;
         const bScore = bDays < 0 ? Number.POSITIVE_INFINITY - 1 : bDays;
         return aScore - bScore || a.title.localeCompare(b.title);
@@ -223,7 +227,7 @@ function sortPrograms(items: Program[], sort: SortKey): Program[] {
     case 'relevance':
     default:
       return sorted.sort((a, b) => {
-        const statusWeight = { open: 0, upcoming: 1, rolling: 2, closed: 3 } as const;
+        const statusWeight = { open: 0, upcoming: 1, rolling: 2, active: 3, closed: 4 } as const;
         return (
           Number(b.featured) - Number(a.featured) ||
           statusWeight[a.status] - statusWeight[b.status] ||
@@ -236,7 +240,7 @@ function sortPrograms(items: Program[], sort: SortKey): Program[] {
 
 export function filterPrograms(partial: Partial<ProgramFilters> = {}): Paginated<Program> {
   const filters: ProgramFilters = { ...DEFAULT_FILTERS, ...partial };
-  const filtered = programs.filter((program) => {
+  const filtered = getAllPrograms().filter((program) => {
     if (!matchesQuery(program, filters.query)) return false;
     if (filters.categories.length && !filters.categories.some((c) => program.categories.includes(c)))
       return false;

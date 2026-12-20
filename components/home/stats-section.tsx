@@ -12,7 +12,7 @@ export function StatsSection({
 }) {
   const tiles = [
     { value: String(stats.total), label: 'Programs tracked', hint: 'Mentorships, internships, fellowships and events' },
-    { value: String(stats.paid), label: 'Paid opportunities', hint: 'Up to $' + stats.maxStipend.toLocaleString('en-US') + ' per contributor' },
+    { value: String(stats.paid), label: 'Paid opportunities', hint: 'Includes stipends and project grants' },
     { value: String(stats.organizations), label: 'Organizations', hint: 'From Google and the Linux Foundation to KDE' },
     { value: String(resourceCount), label: 'Curated resources', hint: 'Across 23 topics, all actively maintained' },
     { value: String(stats.beginnerFriendly), label: 'Beginner friendly', hint: 'No prior contributions required' },

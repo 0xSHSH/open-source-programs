@@ -1,3 +1,4 @@
+import type { ProgramStatus } from '@/types';
 import { CalendarClock } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { relativeDeadline, urgencyOf } from '@/utils/date';
@@ -9,9 +10,16 @@ const VARIANTS = {
   none: 'muted',
 } as const;
 
-export function DeadlinePill({ deadlineDate, fallback = 'Rolling' }: { deadlineDate: string | null; fallback?: string }) {
-  const urgency = urgencyOf(deadlineDate);
-  const label = deadlineDate ? relativeDeadline(deadlineDate) : fallback;
+export function DeadlinePill({ deadlineDate, status }: {
+  deadlineDate: string | null;
+  status: ProgramStatus;
+}) {
+  if (!deadlineDate && status === 'rolling') return null;
+  const closed = status === 'closed';
+  const urgency = urgencyOf(closed ? null : deadlineDate);
+  const label = !deadlineDate ? 'Date pending'
+    : closed && urgencyOf(deadlineDate) !== 'none' ? 'Deadline passed'
+    : relativeDeadline(deadlineDate);
 
   return (
     <Badge variant={VARIANTS[urgency]} className="gap-1">

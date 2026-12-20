@@ -53,8 +53,9 @@ export const FOOTER_LINKS = [
 ] as const;
 
 export const PROGRAM_CATEGORIES = [
+  { id: 'grant', label: 'Grant', description: 'Funding for open source projects' },
   { id: 'mentorship', label: 'Mentorship', description: 'Mentor-led contribution programs' },
-  { id: 'internship', label: 'Internship', description: 'Structured paid internships' },
+  { id: 'internship', label: 'Internship', description: 'Structured internships' },
   { id: 'fellowship', label: 'Fellowship', description: 'Cohort based fellowships' },
   { id: 'stipend', label: 'Paid stipend', description: 'Programs that pay contributors' },
   { id: 'event', label: 'Event', description: 'Time boxed community events' },
@@ -131,8 +132,9 @@ export const DIFFICULTIES: Array<{ id: Difficulty; label: string }> = [
 export const PROGRAM_STATUSES: Array<{ id: ProgramStatus; label: string; hint: string }> = [
   { id: 'open', label: 'Open now', hint: 'Applications are open today' },
   { id: 'upcoming', label: 'Upcoming', hint: 'Opens later this cycle' },
-  { id: 'rolling', label: 'Rolling', hint: 'Accepts applications year round' },
-  { id: 'closed', label: 'Closed', hint: 'This cycle has finished' },
+  { id: 'rolling', label: 'Rolling', hint: 'Intake varies by project or batch' },
+  { id: 'active', label: 'In progress', hint: 'Projects are underway' },
+  { id: 'closed', label: 'Closed', hint: 'Applications have ended' },
 ];
 
 export const SORT_OPTIONS: Array<{ id: SortKey; label: string }> = [
@@ -167,5 +169,4 @@ export const STORAGE_KEYS = {
   recentSearches: 'osp:recent-searches',
 } as const;
 
-/** Reference date used for deadline maths so server and client renders agree. */
-export const TODAY_ISO = '2026-08-04';
+export const DATA_REVIEWED = '2026-12-20';

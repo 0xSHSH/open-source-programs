@@ -2,7 +2,7 @@ export type Difficulty = 'beginner' | 'intermediate' | 'advanced';
 
 export type LocationType = 'remote' | 'hybrid' | 'onsite';
 
-export type ProgramStatus = 'open' | 'upcoming' | 'closed' | 'rolling';
+export type ProgramStatus = 'open' | 'upcoming' | 'closed' | 'active' | 'rolling';
 
 export type ProgramEventType =
   | 'application_open'
@@ -41,6 +41,9 @@ export interface Program {
   website: string;
   deadline: string;
   deadlineDate: string | null;
+  scheduleUrl?: string;
+  opensAt?: string;
+  closesAt?: string;
   cadence: string;
   status: ProgramStatus;
   difficulty: Difficulty;

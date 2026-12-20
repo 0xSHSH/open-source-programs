@@ -37,6 +37,7 @@ export const statusLabel: Record<ProgramStatus, string> = {
   open: 'Open now',
   upcoming: 'Upcoming',
   rolling: 'Rolling',
+  active: 'In progress',
   closed: 'Closed',
 };
 

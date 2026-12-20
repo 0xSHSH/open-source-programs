@@ -7,7 +7,7 @@ const ITEMS = [
     href: '/programs',
     icon: Rocket,
     title: 'Programs',
-    description: 'Filter 24 programs by stipend, difficulty, stack and status.',
+    description: 'Filter programs by stipend, difficulty, stack and status.',
   },
   {
     href: '/timeline',

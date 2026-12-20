@@ -1,7 +1,6 @@
 import { TimelineView } from '@/components/timeline/timeline-view';
 import { PageHeader } from '@/components/shared/page-header';
 import { StatTile } from '@/components/shared/stat-tile';
-import { TODAY_ISO } from '@/constants';
 import { getAllPrograms, getTimelineEntries, getTimelineYears } from '@/lib/programs';
 import { buildMetadata } from '@/lib/seo';
 import { daysUntil } from '@/utils/date';
@@ -11,16 +10,20 @@ export const metadata = buildMetadata({
   description:
     'An interactive timeline of every open source program deadline, announcement and cohort start across 2026 and 2027.',
   path: '/timeline',
-  keywords: ['gsoc timeline', 'outreachy deadline', 'open source deadlines 2026'],
+  keywords: ['gsoc timeline', 'outreachy deadline', 'open source deadlines 2027'],
 });
 
 export default function TimelinePage() {
+  const today = new Date().toISOString().slice(0, 10);
   const entries = getTimelineEntries();
   const years = getTimelineYears();
   const programs = getAllPrograms();
 
   const upcoming = entries.filter((entry) => daysUntil(entry.date) >= 0);
-  const nextDeadline = upcoming.find((entry) => entry.type === 'application_close');
+  const nextDeadline = upcoming.find(
+    (entry) => entry.confirmed && entry.type === 'application_close' &&
+      programs.some((p) => p.id === entry.programId && p.status !== 'closed'),
+  );
 
   return (
     <div className="flex flex-col gap-10">
@@ -31,7 +34,7 @@ export default function TimelinePage() {
       >
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           <StatTile value={String(entries.length)} label="Tracked events" />
-          <StatTile value={String(upcoming.length)} label="Still ahead" hint={'From ' + TODAY_ISO} />
+          <StatTile value={String(upcoming.length)} label="Still ahead" hint={'From ' + today} />
           <StatTile value={String(years.length)} label="Years covered" />
           <StatTile
             value={nextDeadline ? String(daysUntil(nextDeadline.date)) + 'd' : '-'}
@@ -44,7 +47,7 @@ export default function TimelinePage() {
       <TimelineView
         entries={entries}
         years={years}
-        currentYear={TODAY_ISO.slice(0, 4)}
+        currentYear={today.slice(0, 4)}
         programOptions={programs.map((program) => ({ id: program.id, title: program.title }))}
       />
     </div>

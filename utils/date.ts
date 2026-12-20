@@ -1,4 +1,3 @@
-import { TODAY_ISO } from '@/constants';
 import type { ProgramEvent } from '@/types';
 
 const MS_PER_DAY = 1000 * 60 * 60 * 24;
@@ -10,7 +9,7 @@ export function parseISODate(value: string) {
 }
 
 export function referenceDate() {
-  return parseISODate(TODAY_ISO);
+  return parseISODate(new Date().toISOString().slice(0, 10));
 }
 
 export function formatDate(value: string, options?: Intl.DateTimeFormatOptions) {
@@ -38,6 +37,7 @@ export function isPast(value: string) {
 export function relativeDeadline(value: string | null) {
   if (!value) return 'Rolling';
   const days = daysUntil(value);
+  if (days === -1) return 'Closed yesterday';
   if (days < 0) return 'Closed ' + Math.abs(days) + ' days ago';
   if (days === 0) return 'Closes today';
   if (days === 1) return 'Closes tomorrow';

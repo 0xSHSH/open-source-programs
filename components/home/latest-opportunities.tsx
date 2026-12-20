@@ -39,7 +39,7 @@ export function LatestOpportunities({ programs }: { programs: Program[] }) {
 
             <div className="flex shrink-0 items-center gap-3">
               <div className="flex flex-col items-start gap-1 sm:items-end">
-                <DeadlinePill deadlineDate={program.deadlineDate} />
+                <DeadlinePill deadlineDate={program.deadlineDate} status={program.status} />
                 {program.deadlineDate ? (
                   <span className="text-muted-foreground text-xs">{formatDate(program.deadlineDate)}</span>
                 ) : null}
