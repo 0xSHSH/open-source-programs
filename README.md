@@ -97,3 +97,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines on how to submit bugs, f
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## Developer Directory
+
+Discover more developer tools and resources on [ToolIndex](https://toolindex.org/).
